@@ -1,3 +1,13 @@
+**[Github Guide](Github-Guide)**
+* **[Overview](Github-Guide#overview)**
+* **[Local / Remote Repositories](Github-Guide#local--remote-repositories)**
+* **[History](Github-Guide#history)**
+* **[Committing Changes](Github-Guide#committing-changes)**
+* **[Pushing Changes](Github-Guide#pushing-changes)**
+* **[Pulling Changes](Github-Guide#pulling-changes)**
+* **[Branching and Merging](Github-Guide#branching-and-merging)**
+* **[Github Online](Github-Guide#github-online)**
+
 ##Overview
 Github is a tool that allows people to collaborate on projects. More importantly, it provides something called source control. Basically, it will store all previous iterations of the code so if something goes wrong, it is possible to recover an older working version.
 
