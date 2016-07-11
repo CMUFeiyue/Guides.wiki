@@ -22,8 +22,7 @@ public static final int JOYSTICK_PORT = 0;
 
 [[https://github.com/CMUFeiyue/Guides/blob/master/images/running/launch00.png]]
 
-Go to Eclipse and open the Robot.java class. Launch your code as described in the Eclipse Guide and as seen below.
-
+Go to Eclipse and open the Robot.java class. Launch your code as described in the [Eclipse Guide](Eclipse-Guide) and as seen below.
 
 ##Enable the Robot
 
