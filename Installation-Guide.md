@@ -10,9 +10,6 @@
   * **[Automatic updates](Installation-Guide#automatic-updates)**
 * **[Online Installing the Development Plugins](Installation-Guide#online-installing-the-development-plugins)**
   * **[Selecting the correct plugins](Installation-Guide#selecting-the-correct-plugins)**
-* **[Troubleshooting](Installation-Guide#troubleshooting)**
-  * **[Unable to read repository](Installation-Guide#unable-to-read-repository)**
-  * **[Need Java 1.7 or newer](Installation-Guide#need-java-17-or-newer)**
 * **[Github Desktop](Installation-Guide#github-desktop)**
 * **[Setting Up Java with Github](Installation-Guide#setting-up-java-with-github)**
 * **[Driver Station](Installation-Guide#driver-station)**
@@ -129,22 +126,6 @@ When Eclipse starts:
 3. Click Next, Next on the next page, then click the radio button to accept the license agreement and click Finish
 4. If you receive a Security Warning prompt, click OK to continue.
 5. When prompted, restart Eclipse. After Eclipse restarts and you select your Workspace (if prompted) you will see a dialog that says Installing Java. This details the installation progress of the plugins, wait for the install to complete before proceeding. This dialog should only appear when the plugins are first installed or updated.
-
-##Troubleshooting
-Below are some troubleshooting steps for commonly encountered issues
-
-###Unable to read repository
-"Unable to read repository at http://first.wpi.edu/FRC/roborio/release/eclipse/content.xml” occurs if Eclipse cannot contact the server to download the plugins.
-
-[[https://github.com/CMUFeiyue/Guides/blob/master/images/installation/troubleshoot00.png]]
-
-There are a couple possible causes of this issue:
-1. Your computer is not connected to the Internet. Verify your network connection and try again.
-2. Your firewall is blocking Eclipse. Try adding an exception for Eclipse or disabling your Firewall.
-3. Your proxy settings were read improperly by Eclipse. In Eclipse Select Window->Preferences->General->Network Connections. If you don't use a proxy or don't know, set the Active Provider to Direct. If you use a proxy set the Active Provider to Manual and configure the proxy information by selecting the protocol and clicking Edit.
-
-###Need Java 1.7 or newer
-If you get an error message when attempting to run Eclipse that says you "need Java 1.7 or newer", you have mismatched versions of Java and Eclipse installed. The easiest fix is to go back and download the other version of Eclipse (32 bit if you had 64, 64 if you had 32).
 
 ##Github Desktop
 Download the Github Desktop by going to the (Github website)[https://desktop.github.com/] and simply hitting download. Navigate to the Downloads folder and double click on “GitHubSetup.exe” to install the application. Launch it from the Start Menu.
