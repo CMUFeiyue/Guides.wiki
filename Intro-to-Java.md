@@ -10,7 +10,7 @@
   * **[Constructor](Intro-to-Java#constructor)**
   * **[Getter](Intro-to-Java#getter)**
   * **[Setter](Intro-to-Java#setter)**
-  * **[Other](Intro-to-Java#other)**
+  * **[General](Intro-to-Java#general)**
 * **[Using a Class](Intro-to-Java#using-a-class)**
 * **[Style](Intro-to-Java#style)**
 
@@ -145,7 +145,7 @@ A setter is basically the opposite of a getter. It takes a value as a parameter 
 19      }
 ```
 
-###Other
+###General
 A class can have as many methods as needed, and they don’t all have to fit into the types specified above. In fact, most of them won’t. A method is simply a task that the class can perform. In the example below, a students year can be increased by one (at the end of the year perhaps). Methods can have any type of return value and any number of parameter. They can be incredibly complex and call other methods, even from different classes. The possibilities are endless.
 
 ```java
