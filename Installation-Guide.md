@@ -3,9 +3,6 @@
 * **[Tools](Installation-Guide#tools)**
 * **[Downloading Java](Installation-Guide#downloading-java)**
 * **[Download Eclipse](Installation-Guide#download-eclipse)**
-  * **[Unpack the Eclipse folder and move it to Program Files](Installation-Guide#unpack-the-eclipse-folder-and-move-it-to-program-files)**
-  * **[Move the extracted eclipse folder to Program Files](Installation-Guide#move-the-extracted-eclipse-folder-to-program-files)**
-  * **[Starting Eclipse for the first time](Installation-Guide#starting-eclipse-for-the-first-time)**
 * **[Setting up the JDK in Eclipse](Installation-Guide#setting-up-the-jdk-in-eclipse)**
   * **[Adding the JDK](Installation-Guide#adding-the-jdk)**
 * **[Configuring Eclipse](Installation-Guide#configuring-eclipse)**
@@ -56,19 +53,13 @@ You can get eclipse Mars (4.2) from the [Java web site](https://eclipse.org/down
 
 Select the Windows 64 bit version of Eclipse IDE for Java Developers and click the link to download. Choose a location such as the downloads folder for the zip file.
 
-###Unpack the Eclipse folder and move it to Program Files
-
 [[https://github.com/CMUFeiyue/Guides/blob/master/images/installation/eclipse01.png]]
 
 Extract the contents of the zip file by right-clicking on the .zip file in a windows explorer window and selecting "Extract All..." and taking the default for the location to extract it.
 
-###Move the extracted eclipse folder to Program Files
-
 [[https://github.com/CMUFeiyue/Guides/blob/master/images/installation/eclipse02.png]]
 
 Move the extracted folder to Program Files. Within the eclipse folder you'll see the executable file "eclipse". You can right-click on "eclipse.exe" and select "Pin to task bar” to make it easier to run eclipse without having to find the installation location.
-
-###Starting Eclipse for the first time
 
 [[https://github.com/CMUFeiyue/Guides/blob/master/images/installation/eclipse03.png]]
 
