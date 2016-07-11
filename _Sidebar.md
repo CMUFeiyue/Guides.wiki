@@ -1,2 +1,0 @@
-- **[Installation Guide](Installation-Guide)**
-  - **[Java](Installation-Guide#downloading-java)**
