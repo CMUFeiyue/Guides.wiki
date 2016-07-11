@@ -226,11 +226,11 @@ Click Next
 
 After the product is activated, Click Finish. If prompted to Reboot, click Yes
 
-##Microsoft .NET Framework
+###Microsoft .NET Framework
 
 [[https://github.com/CMUFeiyue/Guides/blob/master/images/installation/driver17.png]]
 
-If installing on Windows 8 or 10, the Microsoft .NET Framework 3.5 may need to be installed for the driver station. If you see the dialog shown above, click "Cancel" and perform the steps shown below. An internet connection is required to complete these steps.
+If installing on Windows 8 or 10, the Microsoft .NET Framework 3.5 may need to be installed for the driver station. **Only if you see the dialog shown above, click "Cancel" and perform the steps shown below**. An internet connection is required to complete these steps.
 
 Programs and Features
 
@@ -238,12 +238,13 @@ Programs and Features
 
 Open the "Programs and Features" window from the control panel and click on "Turn Windows features on or off"
 
-###Windows Features (.NET Framework 3.5 not on)
+####Windows Features (.NET Framework 3.5 not on)
 
 [[https://github.com/CMUFeiyue/Guides/blob/master/images/installation/driver19.png]]
 
 Select ".NET Framework 3.5 (includes .NET 2.0 and 3.0)" to enable it (a black dot, not a check box will appear) and then click "OK". When installation finishes restart installation of FRC 2016 Update Suite.
-Windows Features (.NET Framework 3.5 already on)
+
+####Windows Features (.NET Framework 3.5 already on)
 
 [[https://github.com/CMUFeiyue/Guides/blob/master/images/installation/driver20.png]]
 
