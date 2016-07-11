@@ -1,11 +1,11 @@
 **[Programming the Robot](Programming-the-Robot)**
 * **[Overview](Programming-the-Robot#overview)**
 * **[Command Based Project Outline](Programming-the-Robot#command-based-project-outline)**
-  * **[RobotMap](Programming-the-Robot#robotmap)
-  * **[Subsystems](Programming-the-Robot#subsystems)
-  * **[Robot](Programming-the-Robot#robot)
-  * **[Commands](Programming-the-Robot#commands)
-  * **[OI(Operator Interface)](Programming-the-Robot#OI(Operator Interface))
+  * **[RobotMap](Programming-the-Robot#robotmap)**
+  * **[Subsystems](Programming-the-Robot#subsystems)**
+  * **[Robot](Programming-the-Robot#robot)**
+  * **[Commands](Programming-the-Robot#commands)**
+  * **[OI(Operator Interface)](Programming-the-Robot#OI(Operator Interface))**
 * **[RobotMap.java](Programming-the-Robot#robotmapjava)**
 * **[Robot.java](Programming-the-Robot#robotjava)**
 * **[Command](Programming-the-Robot#command)**
