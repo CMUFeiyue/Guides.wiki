@@ -1,3 +1,16 @@
+**[Eclipse Guide](Eclipse-Guide)**
+* **[Overview](Eclipse-Guide#overview)**
+* **[Opening Eclipse](Eclipse-Guide#opening-eclipse)**
+* **[Workbench Layout](Eclipse-Guide#workbench-layout)**
+  * **[1) Package Explorer](Eclipse-Guide#1-package-explorer)**
+  * **[2) Editor Window](Eclipse-Guide#2-editor-window)**
+  * **[3) Console](Eclipse-Guide#3-console)**
+  * **[4) Riolog](Eclipse-Guide#4-riolog)**
+* **[A few key buttons](Eclipse-Guide#a-few-key-buttons)**
+* **[Creating a New (Command Based) Project](Eclipse-Guide#creating-a-new-command-based-project)**
+* **[Creating a New Class](Eclipse-Guide#creating-a-new-class)**
+* **[Editing Your Code](Eclipse-Guide#editing-your-code)**
+
 ##Overview
 This guide goes over the basics of using Eclipse to edit code. It details operations such as creating new classes, running code and viewing output. It focuses on working on a command based robot so the instructions may vary for other types of projects.
 
