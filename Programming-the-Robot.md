@@ -1,3 +1,16 @@
+**[Programming the Robot](Programming-the-Robot)**
+* **[Overview](Programming-the-Robot#overview)**
+* **[Command Based Project Outline](Programming-the-Robot#command-based-project-outline)**
+  * **[RobotMap](Programming-the-Robot#robotmap)
+  * **[Subsystems](Programming-the-Robot#subsystems)
+  * **[Robot](Programming-the-Robot#robot)
+  * **[Commands](Programming-the-Robot#commands)
+  * **[OI(Operator Interface)](Programming-the-Robot#OI(Operator Interface))
+* **[RobotMap.java](Programming-the-Robot#robotmapjava)**
+* **[Robot.java](Programming-the-Robot#robotjava)**
+* **[Command](Programming-the-Robot#command)**
+* **[OI.java](Programming-the-Robot#oijava)**
+
 ##Overview
 This guide goes over the general structure of a Command Based robot and introduces how to edit the classes to obtain the desired functionality. By the end of this guide you should be able to download code to the robot that will spin the motor.
 
@@ -112,7 +125,7 @@ Create methods that represent actions within the ```DriveMotor``` class. The ```
 
 ##Robot.java
 
-**Remove lines 8, 9, 15 and 24.**
+**Remove lines 8, 9, 15 and 24 from the code. They are marked with ```>>>```**
 
 ```java
 1    //Robot.java
@@ -122,14 +135,14 @@ Create methods that represent actions within the ```DriveMotor``` class. The ```
 5    import edu.wpi.first.wpilibj.command.Command;
 6    import edu.wpi.first.wpilibj.command.Scheduler;
 7    import edu.wpi.first.wpilibj.livewindow.LiveWindow;
-8    import org.usfirst.frc.team3504.robot.commands.ExampleCommand;
-9    import org.usfirst.frc.team3504.robot.subsystems.ExampleSubsystem;
+>>> 8    import org.usfirst.frc.team3504.robot.commands.ExampleCommand;
+>>> 9    import org.usfirst.frc.team3504.robot.subsystems.ExampleSubsystem;
 10   import edu.wpi.first.wpilibj.smartdashboard.SendableChooser;
 11   import edu.wpi.first.wpilibj.smartdashboard.SmartDashboard;
 12   
 13   public class Robot extends IterativeRobot {
 14   
-15     public static final ExampleSubsystem exampleSubsystem = new ExampleSubsystem();
+>>> 15     public static final ExampleSubsystem exampleSubsystem = new ExampleSubsystem();
 16     public static OI oi;
 17   
 18     Command autonomousCommand;
@@ -138,7 +151,7 @@ Create methods that represent actions within the ```DriveMotor``` class. The ```
 21     public void robotInit() {
 22   	    oi = new OI();
 23         chooser = new SendableChooser();
-24         chooser.addDefault("Default Auto", new ExampleCommand());
+>>> 24         chooser.addDefault("Default Auto", new ExampleCommand());
 25     //  chooser.addObject("My Auto", new MyAutoCommand());
 26         SmartDashboard.putData("Auto mode", chooser);
 27     }
@@ -241,14 +254,14 @@ In the method end, make sure to stop the robot so that it doesn’t run forever.
 ```
 
 ##OI.java
-**Remove line 5**
+**Remove line 5 from the code. It is marked with ```>>>```**
 
 ```java
 1    //IO.java
 2    package org.usfirst.frc.team3504.robot;
 3
 4    import edu.wpi.first.wpilibj.buttons.Button;
-5    import org.usfirst.frc.team3504.robot.commands.ExampleCommand;
+>>> 5    import org.usfirst.frc.team3504.robot.commands.ExampleCommand;
 6
 7    public class OI {
 8
