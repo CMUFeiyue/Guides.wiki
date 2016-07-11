@@ -35,9 +35,9 @@ This is the default layout of your workspace. It is separated into several diffe
 [[https://github.com/CMUFeiyue/Guides/blob/master/images/eclipse/layout01.png]]
 
 The package explorer allows you to see all the projects contained in this workspace.
-A. Click on the arrows to expand a project or package
-B. Code in Java is organized in a hierarchy of containers. A Project is top level container that holds all the code for any particular task. It contains Packages which in turn contain Classes. 
-C. A Class is what contains your actual code. Double click on any class to open it.
+A. Click on the **arrows** to expand a project or package
+B. Code in Java is organized in a hierarchy of containers. A **Project** is top level container that holds all the code for any particular task. It contains **Packages** which in turn contain **Classes**. 
+C. A **Class** is what contains your actual code. Double click on any class to open it.
 
 For more information on this structure, please refer to the Intro to Java guide.
 
@@ -49,23 +49,23 @@ Classes you open will show up as tabs in this window. You can then edit the code
 
 ###3) Console
 
-The Console is the default destination standard programs will print to.
+The **Console** is the default destination standard programs will print to.
 
 ###4) Riolog
 
-The Riolog is the default destination robot programs will print to.
+The **Riolog** is the default destination robot programs will print to.
 
 ##A few key buttons
 
 [[https://github.com/CMUFeiyue/Guides/blob/master/images/eclipse/running00.png]]
 
-A. The Run button lets you compile and execute (run) your code. 
+A. The **Run** button lets you compile and execute (run) your code. 
 
 [[https://github.com/CMUFeiyue/Guides/blob/master/images/eclipse/running01.png]]
 
 For Robot projects you’ll want to Run As → WPILib Java Deploy.
 	
-B. Clicking the Stop button will terminate a running program. This is very useful if something goes wrong.
+B. Clicking the **Stop** button will terminate a running program. This is very useful if something goes wrong.
 
 ##Creating a New (Command Based) Project  
 
@@ -90,10 +90,10 @@ To create a class go to File – New – Other and expand the “WPILib Robot Ja
 [[https://github.com/CMUFeiyue/Guides/blob/master/images/eclipse/class02.png]]
 [[https://github.com/CMUFeiyue/Guides/blob/master/images/eclipse/class03.png]]
 
-Select “Command” or “Subsystem” depending on what kind of class you want to create and click next. Select the project you would like to put this class in using the dropdown menu. Name your class and hit finish.
+Select **“Command”** or **“Subsystem”** depending on what kind of class you want to create and click next. Select the project you would like to put this class in using the dropdown menu. Name your class and hit finish.
 
 ##Editing Your Code
 
 You can visit Help → Key Assist for helpful keyboard shortcuts. Make sure to save your changes often.
 
-
+TODO: Make this section actually helpful
