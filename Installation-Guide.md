@@ -1,3 +1,21 @@
+**[Installation Guide](Installation-Guide)**
+* **[Overview](Installation-Guide#overview)**
+* **[Tools](Installation-Guide#tools)**
+* **[Downloading Java](Installation-Guide#downloading-java)**
+* **[Download Eclipse](Installation-Guide#download-eclipse)**
+  * **[Unpack the Eclipse folder and move it to Program Files](Installation-Guide#unpack-the-eclipse-folder-and-move-it-to-program-files)**
+  * **[Move the extracted eclipse folder to Program Files](Installation-Guide#move-the-extracted-eclipse-folder-to-program-files)**
+  * **[Starting Eclipse for the first time](Installation-Guide#starting-eclipse-for-the-first-time)**
+* **[Setting up the JDK in Eclipse](Installation-Guide#setting-up-the-jdk-in-eclipse)**
+  * **[Adding the JDK](Installation-Guide#adding-the-jdk)**
+* **[Configuring Eclipse](Installation-Guide#configuring-eclipse)**
+  * **[Save automatically before build](Installation-Guide#save-automatically-before-build)**
+  * **[Automatic updates](Installation-Guide#automatic-updates)**
+* **[Online Installing the Development Plugins](Installation-Guide#online-installing-the-development-plugins)**
+  * **[Selecting the correct plugins](Installation-Guide#selecting-the-correct-plugins)**
+
+
+
 ##Overview
 This guide outlines the computer setup (or environment) necessary for working with the robot.
 
@@ -45,7 +63,7 @@ Move the extracted folder to Program Files. Within the eclipse folder you'll see
 
 Start Eclipse. The first time Eclipse starts it will ask you for the location of your workspace. A workspace is the location on disk where projects and files are stored by default. You can have multiple workspaces but for now, leave the default workspace and hit ok.
 
-###Setting up the JDK in Eclipse
+##Setting up the JDK in Eclipse
 
 [[https://github.com/CMUFeiyue/Guides/blob/master/images/installation/jdk00.png]]
 
