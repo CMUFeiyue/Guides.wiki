@@ -5,7 +5,7 @@
   * **[Subsystems](Programming-the-Robot#subsystems)**
   * **[Robot](Programming-the-Robot#robot)**
   * **[Commands](Programming-the-Robot#commands)**
-  * **[OI(Operator Interface)](Programming-the-Robot#OI(Operator Interface))**
+  * **[OI(Operator Interface)](Programming-the-Robot#oi-operator-interface)**
 * **[RobotMap.java](Programming-the-Robot#robotmapjava)**
 * **[Robot.java](Programming-the-Robot#robotjava)**
 * **[Command](Programming-the-Robot#command)**
