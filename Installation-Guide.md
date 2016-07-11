@@ -232,8 +232,6 @@ After the product is activated, Click Finish. If prompted to Reboot, click Yes
 
 If installing on Windows 8 or 10, the Microsoft .NET Framework 3.5 may need to be installed for the driver station. **Only if you see the dialog shown above, click "Cancel" and perform the steps shown below**. An internet connection is required to complete these steps.
 
-Programs and Features
-
 [[https://github.com/CMUFeiyue/Guides/blob/master/images/installation/driver18.png]]
 
 Open the "Programs and Features" window from the control panel and click on "Turn Windows features on or off"
