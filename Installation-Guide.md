@@ -1,4 +1,3 @@
-#Installation
 ##Overview
 This guide outlines the computer setup (or environment) necessary for working with the robot.
 
