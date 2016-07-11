@@ -128,7 +128,7 @@ When Eclipse starts:
 5. When prompted, restart Eclipse. After Eclipse restarts and you select your Workspace (if prompted) you will see a dialog that says Installing Java. This details the installation progress of the plugins, wait for the install to complete before proceeding. This dialog should only appear when the plugins are first installed or updated.
 
 ##Github Desktop
-Download the Github Desktop by going to the (Github website)[https://desktop.github.com/] and simply hitting download. Navigate to the Downloads folder and double click on “GitHubSetup.exe” to install the application. Launch it from the Start Menu.
+Download the Github Desktop by going to the [Github website](https://desktop.github.com/) and simply hitting download. Navigate to the Downloads folder and double click on “GitHubSetup.exe” to install the application. Launch it from the Start Menu.
 
 [[https://github.com/CMUFeiyue/Guides/blob/master/images/installation/github00.png]]
 
