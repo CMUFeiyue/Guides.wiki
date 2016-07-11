@@ -1,5 +1,6 @@
 **[Programming the Robot](Programming-the-Robot)**
 * **[Overview](Programming-the-Robot#overview)**
+  * **[Using this Guide](Programming-the-Robot#using-this-guide)**
 * **[Command Based Project Outline](Programming-the-Robot#command-based-project-outline)**
   * **[RobotMap](Programming-the-Robot#robotmap)**
   * **[Subsystems](Programming-the-Robot#subsystems)**
@@ -12,7 +13,47 @@
 * **[OI.java](Programming-the-Robot#oijava)**
 
 ##Overview
-This guide goes over the general structure of a Command Based robot and introduces how to edit the classes to obtain the desired functionality. By the end of this guide you should be able to download code to the robot that will spin the motor.
+This guide goes over the general structure of a Command Based robot and introduces how to edit the classes to obtain the desired functionality. 
+
+###Using this Guide
+This guide will walk you through the code needed to spin a motor at the press of a joystick button. Try not to copy-paste the provided code into your project, but rather type it out and understand its meaning. 
+
+The portions of code meant to be inserted come with line numbers that reference the original code in the section. These line numbers are there for your convenience and should not be copied into the code. An example of how to correctly follow the line numbers can be found below.
+
+**Original Code**
+```java
+1   public static void main(String [] args) {
+2   
+3   }
+```
+
+Adding the following lines.
+```java
+2.1     System.out.println("Hello there");
+2.2     System.out.println("How are you?");
+```
+
+Should result in:
+```java
+1   public static main(String [] args) {
+2       System.out.println("Hello there");
+3       System.out.println("How are you?");
+4   }
+```
+Any subsequent code additions will continue to reference the original line numbers.
+
+Add a comment to line 3.
+```java
+3   }  \\ end of main method.
+```
+
+The final code should look like this:
+```java
+1   public static main(String [] args) {
+2       System.out.println("Hello there");
+3       System.out.println("How are you?");
+4   } \\ end of main method
+```
 
 ##Command Based Project Outline
 Below is a brief overview of the 5 components to the Command based model which we will be using. We’ll go over each component in more detail (and with more code examples) later.
