@@ -1,0 +1,1 @@
+TODO: How to use the Java logger, Github issues, proper comments, commit messages and the like.
