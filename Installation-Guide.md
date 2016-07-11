@@ -13,8 +13,19 @@
   * **[Automatic updates](Installation-Guide#automatic-updates)**
 * **[Online Installing the Development Plugins](Installation-Guide#online-installing-the-development-plugins)**
   * **[Selecting the correct plugins](Installation-Guide#selecting-the-correct-plugins)**
-
-
+* **[Troubleshooting](Installation-Guide#troubleshooting)**
+  * **[Unable to read repository](Installation-Guide#unable-to-read-repository)**
+  * **[Need Java 1.7 or newer](Installation-Guide#need-java-17-or-newer)**
+* **[Github Desktop](Installation-Guide#github-desktop)**
+* **[Setting Up Java with Github](Installation-Guide#setting-up-java-with-github)**
+* **[Driver Station](Installation-Guide#driver-station)**
+  * **[Downloading](Installation-Guide#downloading)**
+  * **[Activating](Installation-Guide#activating)**
+  * **[Microsoft .NET Framework](Installation-Guide#microsoft-net-framework)**
+    * **[Windows Features (.NET Framework 3.5 not on)](Installation-Guide#windows-features-net-framework-35-not-on)**
+    * **[Windows Features (.NET Framework 3.5 already on)](Installation-Guide#windows-features-net-framework-35-already-on)**
+* **[Disabling the Windows Firewall](Installation-Guide#disabling-the-windows-firewall)**
+* **[Final notes](Installation-Guide#final-notes)**
 
 ##Overview
 This guide outlines the computer setup (or environment) necessary for working with the robot.
