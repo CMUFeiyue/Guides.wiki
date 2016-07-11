@@ -1,3 +1,19 @@
+**[Intro to Java](Intro-to-Java)**
+* **[Overview](Intro-to-Java#overview)**
+* **[Java and Object Oriented Programming](Intro-to-Java#java-and-object-oriented-programming)**
+* **[Comments](Intro-to-Java#comments)**
+* **[Blocks](Intro-to-Java#blocks)**
+* **[Variable Descriptors](Intro-to-Java#variable-descriptors)**
+* **[Class Declaration](Intro-to-Java#class-declaration)**
+* **[Methods](Intro-to-Java#methods)**
+  * **[Main](Intro-to-Java#main)**
+  * **[Constructor](Intro-to-Java#constructor)**
+  * **[Getter](Intro-to-Java#getter)**
+  * **[Setter](Intro-to-Java#setter)**
+  * **[Other](Intro-to-Java#other)**
+* **[Using a Class](Intro-to-Java#using-a-class)**
+* **[Style](Intro-to-Java#style)**
+
 ##Overview
 This guide describes the peculiarities of java. It is intended for those who have programmed before, and therefore know basic concepts such as common data types (such as integers and booleans), structures (such as arrays) and control flow (like for and while loops). For more information about those, please refer to the [Intro to Programming Guide](Intro-to-Programming).
 
@@ -129,7 +145,7 @@ A setter is basically the opposite of a getter. It takes a value as a parameter 
 19      }
 ```
 
-##Other
+###Other
 A class can have as many methods as needed, and they don’t all have to fit into the types specified above. In fact, most of them won’t. A method is simply a task that the class can perform. In the example below, a students year can be increased by one (at the end of the year perhaps). Methods can have any type of return value and any number of parameter. They can be incredibly complex and call other methods, even from different classes. The possibilities are endless.
 
 ```java
