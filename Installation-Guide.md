@@ -48,7 +48,7 @@ Start Eclipse. The first time Eclipse starts it will ask you for the location of
 
 ###Setting up the JDK in Eclipse
 
-[[https://github.com/CMUFeiyue/Guides/blob/master/images/installation/eclipse04.png]]
+[[https://github.com/CMUFeiyue/Guides/blob/master/images/installation/jdk00.png]]
 
 Select Windows from the menu bar, then Preferences. Choose Java in the list on the left of the Preferences window, then Installed JREs. Be sure that the installed JDK is selected as shown  (make sure the "Location" field includes jdk 8 or 1.8, the name field may be the same in either location). This will enable eclipse to build Java programs for the RoboRIO. Without this setting you will see error messages about the JRE path not being set correctly.
 
@@ -57,14 +57,14 @@ If you do not see any option with the appropriate location, see the next step "A
 ###Adding the JDK
 **Only** if the JDK is not shown in the step above, complete the steps below.
 
-[[https://github.com/CMUFeiyue/Guides/blob/master/images/installation/eclipse05.png]]
+[[https://github.com/CMUFeiyue/Guides/blob/master/images/installation/jdk01.png]]
 
-1.Click Add
-2.Select Standard VM
-3.Click Next
-4.Click Directory and browse to the folder for the JDK (usually C:\Program Files\Java\* or C:\Program Files (x86)\Java\*). The image shows jdk1.7.0_51, you will likely have a jdk1.8.* version.
-5.Click OK. Pick a name for the JRE such as JDK8.
-6.Click Finish
+1. Click Add
+2. Select Standard VM
+3. Click Next
+4. Click Directory and browse to the folder for the JDK (usually C:\Program Files\Java\* or C:\Program Files (x86)\Java\*). The image shows jdk1.7.0_51, you will likely have a jdk1.8.* version.
+5. Click OK. Pick a name for the JRE such as JDK8.
+6. Click Finish
 7.Make sure the box for the newly added JDK entry is checked.
 8.Click Apply and then OK
 
@@ -94,80 +94,135 @@ It is recommended to install the plugins using this method, which requires an ac
 Eclipse extensions are based on user-installed plugins. To get the WPILib development tools you will need to install the correct plugin for your language.
 
 When Eclipse starts:
-1.Select "Help"
-2.Click "Install new software".
-3.From here you need to add a software update site, the location where the plugins will be downloaded. Push the "Add..." button then fill in the "Add Repository" dialog with:
-4.Name: FRC Plugins
-5.Location: http://first.wpi.edu/FRC/roborio/release/eclipse/
-6.Click "OK".
-Selecting the correct plugins
+1. Select "Help"
+2. Click "Install new software".
+3. From here you need to add a software update site, the location where the plugins will be downloaded. Push the "Add..." button then fill in the "Add Repository" dialog with:
+4. Name: FRC Plugins
+5. Location: http://first.wpi.edu/FRC/roborio/release/eclipse/
+6. Click "OK".
 
-Click the arrows if necessary to expand the WPILib Robot Development menu.
-Select the WPILib Robot Development plugin for Java
-Click Next, Next on the next page, then click the radio button to accept the license agreement and click Finish
-If you receive a Security Warning prompt, click OK to continue.
-When prompted, restart Eclipse. After Eclipse restarts and you select your Workspace (if prompted) you will see a dialog that says Installing Java. This details the installation progress of the plugins, wait for the install to complete before proceeding. This dialog should only appear when the plugins are first installed or updated.
-Troubleshooting
+###Selecting the correct plugins
+
+[[https://github.com/CMUFeiyue/Guides/blob/master/images/installation/configure03.png]]
+
+1. Click the arrows if necessary to expand the WPILib Robot Development menu.
+2. Select the WPILib Robot Development plugin for Java
+3. Click Next, Next on the next page, then click the radio button to accept the license agreement and click Finish
+4. If you receive a Security Warning prompt, click OK to continue.
+5. When prompted, restart Eclipse. After Eclipse restarts and you select your Workspace (if prompted) you will see a dialog that says Installing Java. This details the installation progress of the plugins, wait for the install to complete before proceeding. This dialog should only appear when the plugins are first installed or updated.
+
+##Troubleshooting
 Below are some troubleshooting steps for commonly encountered issues
-Unable to read repository
-Unable to read repository at http://first.wpi.edu/FRC/roborio/release/eclipse/content.xml” occurs if Eclipse cannot contact the server to download the plugins.
+
+###Unable to read repository
+"Unable to read repository at http://first.wpi.edu/FRC/roborio/release/eclipse/content.xml” occurs if Eclipse cannot contact the server to download the plugins.
+
+[[https://github.com/CMUFeiyue/Guides/blob/master/images/installation/troubleshoot00.png]]
 
 There are a couple possible causes of this issue:
-Your computer is not connected to the Internet. Verify your network connection and try again.
-Your firewall is blocking Eclipse. Try adding an exception for Eclipse or disabling your Firewall.
-Your proxy settings were read improperly by Eclipse. In Eclipse Select Window->Preferences->General->Network Connections. If you don't use a proxy or don't know, set the Active Provider to Direct. If you use a proxy set the Active Provider to Manual and configure the proxy information by selecting the protocol and clicking Edit.
-Need Java 1.7 or newer
+1. Your computer is not connected to the Internet. Verify your network connection and try again.
+2. Your firewall is blocking Eclipse. Try adding an exception for Eclipse or disabling your Firewall.
+3. Your proxy settings were read improperly by Eclipse. In Eclipse Select Window->Preferences->General->Network Connections. If you don't use a proxy or don't know, set the Active Provider to Direct. If you use a proxy set the Active Provider to Manual and configure the proxy information by selecting the protocol and clicking Edit.
+
+###Need Java 1.7 or newer
 If you get an error message when attempting to run Eclipse that says you "need Java 1.7 or newer", you have mismatched versions of Java and Eclipse installed. The easiest fix is to go back and download the other version of Eclipse (32 bit if you had 64, 64 if you had 32).
-Github Desktop
-Download the Github Desktop by going to https://desktop.github.com/ and simply hitting download. Navigate to the Downloads folder and double click on “GitHubSetup.exe” to install the application. Launch it from the Start Menu.
+
+##Github Desktop
+Download the Github Desktop by going to the (Github website)[https://desktop.github.com/] and simply hitting download. Navigate to the Downloads folder and double click on “GitHubSetup.exe” to install the application. Launch it from the Start Menu.
+
+[[https://github.com/CMUFeiyue/Guides/blob/master/images/installation/github00.png]]
 
 Enter the appropriate username and password and click Log in. Continue through the Configure step, leaving in the default values. 
 
-Click on the plus in the upper left corner, select Clone → <Name of desired repository> → Clone. Browse to select a destination for this repository. 
-Setting Up Java with Github
+[[https://github.com/CMUFeiyue/Guides/blob/master/images/installation/github01.png]]
 
+Click on the plus in the upper left corner, select Clone → <Name of desired repository> → Clone. Browse to select a destination for this repository. 
+
+##Setting Up Java with Github
+
+[[https://github.com/CMUFeiyue/Guides/blob/master/images/installation/github02.png]]
 
 Once you have Github installed, re-open Java and hit browse to change the workspace to be the directory created by Github. Next, create a temporary robot project. For a currently unknown reason, importing Github projects into a blank workspace does not link to the WPI libraries correctly. Go to File – New – Project – Robot Java Project – Next. Name the Project “Test” and select “Command-Based Robot”. Then click finish. You can delete this project as soon as you finish this section.
+
 Now to import the already existing projects on Github into the workspace. Navigate to File → Import…
 
-Select Git → Project from Git and hit next. Select Existing local repository and click next. 
+[[https://github.com/CMUFeiyue/Guides/blob/master/images/installation/github03.png]]
+
+Select Git → Project from Git and hit next. Select Existing local repository and click next.
+
+[[https://github.com/CMUFeiyue/Guides/blob/master/images/installation/github04.png]]
+
 Go to Add… and Browse for the folder just created by Github. Click Ok and then make sure there is a check mark next to the folder just imported before selecting Finish. 
 
-Click Next again, select “Import existing Eclipse projects” and then click finish. This should populate the Package Explorer on the left with all the projects from the Github repository.
-Driver Station
-The Driver Station is part of the FRC Update Suite
-.Download the update from http://ni.com/download/cds/view/p/id/5773/lang/en
+[[https://github.com/CMUFeiyue/Guides/blob/master/images/installation/github05.png]]
 
-Downloading
+Click Next again, select “Import existing Eclipse projects” and then click finish. This should populate the Package Explorer on the left with all the projects from the Github repository.
+
+##Driver Station
+
+[[https://github.com/CMUFeiyue/Guides/blob/master/images/installation/driver00.png]]
+
+The Driver Station is part of the (FRC Update Suite)[http://ni.com/download/cds/view/p/id/5773/lang/en]
+
+###Downloading
+
+[[https://github.com/CMUFeiyue/Guides/blob/master/images/installation/driver01.png]]
 
 If installing on Windows 8 or 10 and the above error appears, jump down to the Addendum on Windows 8 installation before returning here to re-start the installation.
 
-RIght click on the downloaded zip file and select Extract All. Choose a convenient location to extract to like the Desktop. Open the extracted folder and any subfolders until you reach the folder containing "setup" (may say "setup.exe" on some machines). Double click on the setup icon to launch the installer. Click "Yes" if a Windows Security prompt appears. Click "Next" on the splash screen that appears.
+[[https://github.com/CMUFeiyue/Guides/blob/master/images/installation/driver02.png]]
+
+Right click on the downloaded zip file and select Extract All. Choose a convenient location to extract to like the Desktop. Open the extracted folder and any subfolders until you reach the folder containing "setup" (may say "setup.exe" on some machines). Double click on the setup icon to launch the installer. Click "Yes" if a Windows Security prompt appears. Click "Next" on the splash screen that appears.
+
+[[https://github.com/CMUFeiyue/Guides/blob/master/images/installation/driver03.png]]
 
 Click "Next"
 
+[[https://github.com/CMUFeiyue/Guides/blob/master/images/installation/driver04.png]]
+
 Un-check the box, then Click "Next"
+
+[[https://github.com/CMUFeiyue/Guides/blob/master/images/installation/driver05.png]]
 
 Enter full name and organization and the serial number from your kit of parts then click Next
 
-Select "I accept..." then click "Next"
+[[https://github.com/CMUFeiyue/Guides/blob/master/images/installation/driver06.png]]
 
 Select "I accept..." then click "Next"
 
+[[https://github.com/CMUFeiyue/Guides/blob/master/images/installation/driver07.png]]
 
+Select "I accept..." then click "Next"
+
+[[https://github.com/CMUFeiyue/Guides/blob/master/images/installation/driver08.png]]
+[[https://github.com/CMUFeiyue/Guides/blob/master/images/installation/driver09.png]]
+[[https://github.com/CMUFeiyue/Guides/blob/master/images/installation/driver10.png]]
 
 Make sure the box is checked to Run License Manager... then click Next
-Activating
+
+###Activating
+
+[[https://github.com/CMUFeiyue/Guides/blob/master/images/installation/driver11.png]]
 
 Select your desired activation method (Internet activation recommended), then click Next
 
+[[https://github.com/CMUFeiyue/Guides/blob/master/images/installation/driver12.png]]
+
 Make sure the serial number in the box matches the one from your kit, then click Next.
+
+[[https://github.com/CMUFeiyue/Guides/blob/master/images/installation/driver13.png]]
 
 Log in or create an NI Profile. One profile may be used for multiple installations.
 
-Click Next
+[[https://github.com/CMUFeiyue/Guides/blob/master/images/installation/driver14.png]]
 
 Click Next
+
+[[https://github.com/CMUFeiyue/Guides/blob/master/images/installation/driver15.png]]
+
+Click Next
+
+[[https://github.com/CMUFeiyue/Guides/blob/master/images/installation/driver16.png]]
 
 After the product is activated, Click Finish. If prompted to Reboot, click Yes
 Microsoft .NET Framework
