@@ -44,7 +44,7 @@ Below is the full class, each part of which will be addressed in the following s
 ##Comments
 The syntax for comments is pretty simple and is illustrated below. Java supports single line comments with ```//``` and multiline comments with ```/* <insert comment here> */```.
 
-```
+```java
 // This here is a comment.
 
 /*
@@ -57,7 +57,7 @@ The syntax for comments is pretty simple and is illustrated below. Java supports
 ##Blocks
 Blocking is extremely important in Java, as it allows programmers to split their code into sections. A block is indicated with curly braces ```{``` and ```}``` as shown below. A block marks the beginning and end of a segment of code. Some examples of segments that require being surrounded by braces are classes, methods, and loops. A variable declared within a block does not extend outside the block that is was declared in, unless otherwise specified. The area of the code in which a variable is declared is referred to as its **scope**.
 
-```
+```java
 if(true) {
    // The following code is inside the this block
    int i = 3;
@@ -82,7 +82,7 @@ Another modifier for variables is **static**. This does not change the scope of 
 ##Class Declaration
 To create a new class, simply declare it as shown. ```Public``` states that outside code will be able to see the existence of this new class. ```Class```, obviously, marks it as a class. The last string is the name of the class, in this case ```Student```. 
 
-```
+```java
 1   public class Student {
 
     ... 
@@ -96,14 +96,14 @@ Methods are routines that provide a class with its functionality. Each method ha
 ###Main
 You can specify some classes to have a main method, but it is not required for every class. A main method is what gets run when the overall program first starts.
 
-```
+```java
 public static void main(String [] args)
 ```
 
 ###Constructor
 Each class comes with a special kind of method called a constructor. There is a default constructor if one is not explicitly provided, but you can add as many constructors to a class as needed (as long as the parameters are different for each one). A constructor is what sets up the class whenever a new instance of it is created. In this case it allows a program to create a student with a specific first name, last name and year.  The lines within the constructor set the class variables equal to the strings passed into the function in order to store the provided information. A constructor does not have a return value.
 
-```
+```java
 7       private Student(String first_name, String last_name, int year) {
 8           this.first_name = first_name;
 9           this.last_name = last_name;
@@ -114,7 +114,7 @@ Each class comes with a special kind of method called a constructor. There is a 
 ###Getter
 A getter is a type of method that simply returns a stored value that otherwise may not be visible to outside classes. In this case getFirstName just returns the stored first_name field. This is the only way outside classes would be able to see the value contained in first_name, since that variable is private. This is a good way of controlling access and the format in which the data is seen.
 
-```
+```java
 13      public String getFirstName() {
 14          return first_name;      
 15      }
@@ -123,7 +123,7 @@ A getter is a type of method that simply returns a stored value that otherwise m
 ###Setter
 A setter is basically the opposite of a getter. It takes a value as a parameter and set the field of the class to match. In this case the students email field is being updated to the email provided to the function. Similar to getters, these types of functions allow specific accesses to otherwise private variables. Their return type is typically **void**, which means they don’t actually return a value.
 
-```
+```java
 17      public void setEmail(String email) {
 18          this.email = email;
 19      }
@@ -132,7 +132,7 @@ A setter is basically the opposite of a getter. It takes a value as a parameter 
 ##Other
 A class can have as many methods as needed, and they don’t all have to fit into the types specified above. In fact, most of them won’t. A method is simply a task that the class can perform. In the example below, a students year can be increased by one (at the end of the year perhaps). Methods can have any type of return value and any number of parameter. They can be incredibly complex and call other methods, even from different classes. The possibilities are endless.
 
-```
+```java
 21      public void advanceYear() {
 22          this.year = this.year + 1;
 23      }
@@ -141,7 +141,7 @@ A class can have as many methods as needed, and they don’t all have to fit int
 ##Using a Class
 To create a new instance of a class (or **instantiate** it) simply declare a new variable of the class type and call the class's constructor. This is done in a different class, and will sometimes require you to **import** the class you are trying to use. Imports go at the very top of a file and basically just specify what other classes you will need to reference throughout your code.
 
-```
+```java
 1   import Student;
 2   
 3   private class School() {
