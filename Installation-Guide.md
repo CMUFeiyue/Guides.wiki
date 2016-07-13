@@ -1,6 +1,6 @@
 **[Installation Guide](Installation-Guide)**
 * **[Overview](Installation-Guide#overview)**
-* **[Tools](Installation-Guide#tools)**
+* **[Tools to Install](Installation-Guide#tools-to-install)**
 * **[Downloading Java](Installation-Guide#downloading-java)**
 * **[Download Eclipse](Installation-Guide#download-eclipse)**
 * **[Setting up the JDK in Eclipse](Installation-Guide#setting-up-the-jdk-in-eclipse)**
@@ -28,7 +28,8 @@ It includes the installation instructions for a 64-bit Windows computer (such as
 
 Please refer to the later guides for instructions on how to best utilize the tools.
 
-##Tools
+##Tools to Install
+By the end of this guide you should have the following tools installed.
 - **Java** – Object-oriented programming language used to write commands and procedures 
 - **Eclipse** – Integrated Development Environment (IDE). Basically a fancy text editor that lets you code in Java (and other languages).
 - **Github Desktop** – Desktop applet for github.com, a version of source control that lets you collaborate with other members of the team and save past versions of code.
