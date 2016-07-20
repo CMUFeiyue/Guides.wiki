@@ -176,3 +176,37 @@ public int compare(Particle r1, Particle r2) {
 ```
 
 ###Vision Pipeline
+The example pipeline included in the code,
+
+1. Scales the image down
+2. Thresholds the image based on the attributes of a provided target
+3. Finds all the relevant particles in the image
+4. Draws a bounding box around the largest particle found
+
+The ```findTarget``` method runs this pipeline with a given image and target. The individual steps are explained below.
+```java
+public Image findTarget(Image inputImg, Target target) {
+	Image scaledImg = resizeImage(inputImg, 2, 2);
+	Image thresholdedImg = thresholdImage(scaledImg, target);
+	ArrayList<Particle> particles = identifyParticles(thresholdedImg, target);
+	Image boxImg = drawParticleBox(inputImg, particles);
+	return boxImg;
+}
+```
+
+####1. resizeImage
+```resizeImage``` first creates a new ```NIVision Image``` in which to store the result and calls it ```scaledImg```. It finds the size of the ```inputImg``` using ```NIVision.imaqGetImageSize``` in order to create a new ```NIVision Rect```, ```imageRect``` that will establish which portion of the original image to resize. If the ```imageRect``` is created with dimensions smaller than the original image, the image will be cropped prior to resizing. For example ```NIVision.Rect imageRect = new NIVision.Rect(0, 0, 50, 100)``` would result in only the top 50 and leftmost 100 pixels to be used from here on out.
+
+It then calls ```imaqScale``` with the appropriate parameters. Note that ```NIVision.ScalingMode.SCALE_SMALLER``` is what dictates that the image should be scaled **down** by the ```xscale``` and ```yscale``` provided. Using ```NIVision.ScalingMode.SCALE_LARGER``` would result in the original dimensions being multiplied by the scales, rather than divided.
+
+```java
+public Image resizeImage(Image inputImg, int xscale, int yscale) {
+	Image scaledImg = NIVision.imaqCreateImage(ImageType.IMAGE_RGB, 0);
+		
+	NIVision.GetImageSizeResult inputImgSize = NIVision.imaqGetImageSize(inputImg);
+	NIVision.Rect imageRect = new NIVision.Rect(0, 0, inputImgSize.height, inputImgSize.width);
+	
+	NIVision.imaqScale(scaledImg, inputImg, xscale, yscale, NIVision.ScalingMode.SCALE_SMALLER, imageRect);
+	return scaledImg;
+}
+```
