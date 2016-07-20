@@ -17,7 +17,7 @@
     * **[resizeImage](Understanding-the-Camera-Project#1-resizeimage)**
     * **[thresholdImage](Understanding-the-Camera-Project#2-thresholdimage)**
     * **[identifyParticles](Understanding-the-Camera-Project#3-identifyparticles)**
-    * **[drawBoundingBox](Understanding-the-Camera-Project#4-drawboundingbox)**
+    * **[drawParticleBox](Understanding-the-Camera-Project#4-drawparticlebox)**
 * **[UpdateCam](Understanding-the-Camera-Project#1-updatecam)**
 
 ##Overview
