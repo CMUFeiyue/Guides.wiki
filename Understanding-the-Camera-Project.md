@@ -204,9 +204,27 @@ public Image resizeImage(Image inputImg, int xscale, int yscale) {
 	Image scaledImg = NIVision.imaqCreateImage(ImageType.IMAGE_RGB, 0);
 		
 	NIVision.GetImageSizeResult inputImgSize = NIVision.imaqGetImageSize(inputImg);
-	NIVision.Rect imageRect = new NIVision.Rect(0, 0, inputImgSize.height, inputImgSize.width);
+	NIVision.Rect imageRect = 
+		new NIVision.Rect(0, 0, inputImgSize.height, inputImgSize.width);
 	
-	NIVision.imaqScale(scaledImg, inputImg, xscale, yscale, NIVision.ScalingMode.SCALE_SMALLER, imageRect);
+	NIVision.imaqScale
+		(scaledImg, inputImg, xscale, yscale, NIVision.ScalingMode.SCALE_SMALLER, imageRect);
+
 	return scaledImg;
+}
+```
+
+####2. thresholdImage
+In ```thresholdImage``` a new ```NIVision Image``` gets created to store the result of the thresholding operation. Then, ```imaqColorThreshold``` gets called with the HSV ranges of the target. The third parameter (255) is the ```replaceValue```, in this case black. This means that any pixel that doesn't fit into the ranges provided should get set to black. This value can be anything, but is typically left at black to end up with a binary (black and white) image. ```NIVision.ColorMode.HSV``` dictates that HSV ranges are being used. It is also possible to use ```NIVision.ColorMode.RGB```, however HSV tends to be more precise when working with computer vision and is prefered.
+
+```java
+public Image thresholdImage(Image inputImg, Target target) {
+	//binary image to store the output of the NIVision thresholding function
+	Image thresholdedImg = NIVision.imaqCreateImage(ImageType.IMAGE_U8, 0);
+		
+	NIVision.imaqColorThreshold(thresholdedImg, inputImg, 255, 
+			NIVision.ColorMode.HSV, target.hueRange, target.satRange, target.valRange);
+		
+	return thresholdedImg;
 }
 ```
