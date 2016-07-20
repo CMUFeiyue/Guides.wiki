@@ -176,12 +176,12 @@ public int compare(Particle r1, Particle r2) {
 ```
 
 ###Vision Pipeline
-The example pipeline included in the code,
+The example pipeline included in the code has several steps.
 
-1. Scales the image down
-2. Thresholds the image based on the attributes of a provided target
-3. Finds all the relevant particles in the image
-4. Draws a bounding box around the largest particle found
+1. [```resizeImage```](Understanding-the-Camera-Project#1-resizeimage): Scales the image down
+2. [```thresholdImage```](Understanding-the-Camera-Project#2-thresholdimage): Thresholds the image based on the attributes of a provided target
+3. [```identifyParticles```](Understanding-the-Camera-Project#3-identifyparticles): Finds all the relevant particles in the image
+4. [```drawParticleBox```](Understanding-the-Camera-Project#4-drawparticlebox): Draws a bounding box around the largest particle found
 
 The ```findTarget``` method runs this pipeline with a given image and target. The individual steps are explained below.
 ```java
