@@ -1,7 +1,7 @@
 **[Understanding the Camera Project](Understanding-the-Camera-Project)**
 * **[Overview](Understanding-the-Camera-Project#overview)**
-  * **[Subsystems](Understanding-the-Camera-Project#subsystem-overview)**
-  * **[Commands](Understanding-the-Camera-Project#command-overview)**
+  * **[Subsystems](Understanding-the-Camera-Project#subsystems)**
+  * **[Commands](Understanding-the-Camera-Project#commands)**
 * **[RobotMap.java](Understanding-the-Camera-Project#robotmapjava)**
 * **[CameraManager](Understanding-the-Camera-Project#cameramanager)**
   * **[Constructor](Understanding-the-Camera-Project#constructor)**
