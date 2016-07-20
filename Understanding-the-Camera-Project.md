@@ -207,8 +207,8 @@ public Image resizeImage(Image inputImg, int xscale, int yscale) {
 	NIVision.Rect imageRect = 
 		new NIVision.Rect(0, 0, inputImgSize.height, inputImgSize.width);
 	
-	NIVision.imaqScale
-		(scaledImg, inputImg, xscale, yscale, NIVision.ScalingMode.SCALE_SMALLER, imageRect);
+	NIVision.imaqScale(scaledImg, inputImg, xscale, yscale, 
+		NIVision.ScalingMode.SCALE_SMALLER, imageRect);
 
 	return scaledImg;
 }
@@ -223,7 +223,7 @@ public Image thresholdImage(Image inputImg, Target target) {
 	Image thresholdedImg = NIVision.imaqCreateImage(ImageType.IMAGE_U8, 0);
 		
 	NIVision.imaqColorThreshold(thresholdedImg, inputImg, 255, 
-			NIVision.ColorMode.HSV, target.hueRange, target.satRange, target.valRange);
+		NIVision.ColorMode.HSV, target.hueRange, target.satRange, target.valRange);
 		
 	return thresholdedImg;
 }
