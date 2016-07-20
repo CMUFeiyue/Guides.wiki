@@ -320,3 +320,50 @@ The list of particles is returned.
 ```java
 return particles;
 ```
+
+####4. drawParticleBox
+If there were particles found, ```drawParticleBox``` creates a new ```NIVision Image``` in which to store the result and calls it ```boundedImg```. Note that the ```ImageType``` of this image must be RGB.
+
+```java
+if(particles.size() != 0) {
+	Image boundedImg = NIVision.imaqCreateImage(ImageType.IMAGE_RGB, 0);
+```
+
+It sorts all the particles, so that the largest one is at index 0, and selects that particle.
+```java
+particles.sort(null);
+Particle particle = particles.get(0);
+```
+
+It logs the measurements of the particle for reference.
+```java
+log.info("particle x: " + particle.x);
+log.info("particle y: " + particle.y);
+log.info("particle height: " + particle.height);
+log.info("particle width: " + particle.width);
+```
+
+Then it creates a new ```NIVision.Rect``` with the parameters of the particles bounding box.
+```java
+NIVision.Rect rect = 
+	new NIVision.Rect(particle.y, particle.x, particle.height, particle.width);
+```
+
+It draws this bounding box on top of the image it is provided. This image should be the resized RGB frame.
+```java
+NIVision.imaqDrawShapeOnImage(boundedImg, inputImg, rect, 
+				DrawMode.DRAW_VALUE, ShapeMode.SHAPE_RECT, 0.0f);		
+```
+
+Lastly, it returns the resulting image.
+```java
+return boundedImg;
+```
+
+If no particles were found, it logs an error and returns the image it was given without drawing anything.
+```java
+else {
+	log.warning("no particles found");
+	return inputImg;
+}
+```
