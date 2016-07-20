@@ -195,36 +195,111 @@ public Image findTarget(Image inputImg, Target target) {
 ```
 
 ####1. resizeImage
-```resizeImage``` first creates a new ```NIVision Image``` in which to store the result and calls it ```scaledImg```. It finds the size of the ```inputImg``` using ```NIVision.imaqGetImageSize``` in order to create a new ```NIVision Rect```, ```imageRect``` that will establish which portion of the original image to resize. If the ```imageRect``` is created with dimensions smaller than the original image, the image will be cropped prior to resizing. For example ```NIVision.Rect imageRect = new NIVision.Rect(0, 0, 50, 100)``` would result in only the top 50 and leftmost 100 pixels to be used from here on out.
+```resizeImage``` first creates a new ```NIVision Image``` in which to store the result and calls it ```scaledImg```. Note that the ```ImageType``` of this image must be RGB.
+
+```java
+Image scaledImg = NIVision.imaqCreateImage(ImageType.IMAGE_RGB, 0);
+```
+
+It finds the size of the ```inputImg``` using ```NIVision.imaqGetImageSize```.
+```java
+NIVision.GetImageSizeResult inputImgSize = NIVision.imaqGetImageSize(inputImg);
+```
+
+It uses the ```inputImgSize``` in order to create a new ```NIVision Rect```, ```imageRect``` that will establish which portion of the original image to resize. If the ```imageRect``` is created with dimensions smaller than the original image, the image will be cropped prior to resizing. For example ```NIVision.Rect imageRect = new NIVision.Rect(0, 0, 50, 100)``` would result in only the top 50 and leftmost 100 pixels to be used from here on out.
+
+```java
+NIVision.Rect imageRect = 
+		new NIVision.Rect(0, 0, inputImgSize.height, inputImgSize.width);
+```
 
 It then calls ```imaqScale``` with the appropriate parameters. Note that ```NIVision.ScalingMode.SCALE_SMALLER``` is what dictates that the image should be scaled **down** by the ```xscale``` and ```yscale``` provided. Using ```NIVision.ScalingMode.SCALE_LARGER``` would result in the original dimensions being multiplied by the scales, rather than divided.
 
 ```java
-public Image resizeImage(Image inputImg, int xscale, int yscale) {
-	Image scaledImg = NIVision.imaqCreateImage(ImageType.IMAGE_RGB, 0);
-		
-	NIVision.GetImageSizeResult inputImgSize = NIVision.imaqGetImageSize(inputImg);
-	NIVision.Rect imageRect = 
-		new NIVision.Rect(0, 0, inputImgSize.height, inputImgSize.width);
-	
-	NIVision.imaqScale(scaledImg, inputImg, xscale, yscale, 
+NIVision.imaqScale(scaledImg, inputImg, xscale, yscale, 
 		NIVision.ScalingMode.SCALE_SMALLER, imageRect);
+```
 
-	return scaledImg;
-}
+Lastly, it returns the resulting image.
+```java
+return scaledImg;
 ```
 
 ####2. thresholdImage
-In ```thresholdImage``` a new ```NIVision Image``` gets created to store the result of the thresholding operation. Then, ```imaqColorThreshold``` gets called with the HSV ranges of the target. The third parameter (255) is the ```replaceValue```, in this case black. This means that any pixel that doesn't fit into the ranges provided should get set to black. This value can be anything, but is typically left at black to end up with a binary (black and white) image. ```NIVision.ColorMode.HSV``` dictates that HSV ranges are being used. It is also possible to use ```NIVision.ColorMode.RGB```, however HSV tends to be more precise when working with computer vision and is prefered.
+```thresholdImage``` first creates a new ```NIVision Image``` in which to store the result and calls it ```thresholdedImg```. Note that the ```ImageType``` of this is ```U8```, which means it is a binary (black and white) image.
 
 ```java
-public Image thresholdImage(Image inputImg, Target target) {
-	//binary image to store the output of the NIVision thresholding function
-	Image thresholdedImg = NIVision.imaqCreateImage(ImageType.IMAGE_U8, 0);
-		
-	NIVision.imaqColorThreshold(thresholdedImg, inputImg, 255, 
+Image thresholdedImg = NIVision.imaqCreateImage(ImageType.IMAGE_U8, 0);
+```
+
+Then, ```imaqColorThreshold``` gets called with the HSV ranges of the target. The third parameter (255) is the ```replaceValue```, in this case black. This means that any pixel that doesn't fit into the ranges provided should get set to black. This value can be anything, but is typically left at black to end up with a binary (black and white) image. ```NIVision.ColorMode.HSV``` dictates that HSV ranges are being used. It is also possible to use ```NIVision.ColorMode.RGB```, however HSV tends to be more precise when working with computer vision and is prefered.
+
+```java
+NIVision.imaqColorThreshold(thresholdedImg, inputImg, 255, 
 		NIVision.ColorMode.HSV, target.hueRange, target.satRange, target.valRange);
-		
+```
+
+Lastly, it returns the resulting image.
+```java
 	return thresholdedImg;
 }
+```
+
+####3. identifyParticles
+```identifyParticles``` first creates a new ```NIVision Image``` in which to store the result and calls it ```filteredImg```. Note that the ```ImageType``` of this is ```U8```, which means it is a binary (black and white) image.
+
+```java
+Image filteredImg = NIVision.imaqCreateImage(ImageType.IMAGE_U8, 0);
+```
+
+It creates a new array of filter criteria with only one element.
+```java
+NIVision.ParticleFilterCriteria2 filterCriteria[] = new NIVision.ParticleFilterCriteria2[1];
+```
+
+It creates the only element in the ```filterCriteria``` array. It dictates that the parameter being used is the percent area of the particle with respect to the whole image using ```NIVision.MeasurementType.MT_AREA_BY_IMAGE_AREA```. It also passes in the targets ```minPercentArea``` as the lower bound to the range of accepted area percentages. It uses 100 as an upper bound, so particles cannot be "too large". The last two paraterers, both zero, mean that the measurement is in uncalibrated pixels (instead of real-world values) and that particles on the border of the image should not be rejected.
+```java
+filterCriteria[0] = new NIVision.ParticleFilterCriteria2
+			(NIVision.MeasurementType.MT_AREA_BY_IMAGE_AREA, target.minPercentArea, 100.0, 0, 0);
+```
+
+
+```java
+public ArrayList<Particle> identifyParticles(Image inputImg, Target target) {
+		
+		
+		
+		
+		NIVision.ParticleFilterOptions2 filterOptions = new NIVision.ParticleFilterOptions2(0,0,1,1);
+
+		int imaqError = NIVision.imaqParticleFilter4(filteredImg, inputImg, filterCriteria, 
+														filterOptions, null);
+
+		int numParticles = NIVision.imaqCountParticles(filteredImg, 1);
+		
+		ArrayList<Particle> particles = new ArrayList<Particle>();
+		
+		//properties of the particle that should be measured and stored in a Particle instance
+		NIVision.MeasurementType[] imaqProperties = 
+			{ 	NIVision.MeasurementType.MT_AREA_BY_IMAGE_AREA,
+				NIVision.MeasurementType.MT_AREA,
+				NIVision.MeasurementType.MT_FIRST_PIXEL_X,
+				NIVision.MeasurementType.MT_FIRST_PIXEL_X,
+				NIVision.MeasurementType.MT_BOUNDING_RECT_HEIGHT,
+				NIVision.MeasurementType.MT_BOUNDING_RECT_WIDTH		};
+		
+		//the properties of a particle in order (areaPercent, area, x, y, width and height)
+		double[] parProperties = new double[6];
+		
+		for(int particleIndex = 0; particleIndex < numParticles; particleIndex++){
+			for(int property = 0; property < imaqProperties.length; property++) {
+				parProperties[property] = 
+						NIVision.imaqMeasureParticle
+							(filteredImg, particleIndex, 0, imaqProperties[property]);
+			}
+			Particle par = new Particle(parProperties);
+			particles.add(par);
+		}
+		
+		return particles;
 ```
