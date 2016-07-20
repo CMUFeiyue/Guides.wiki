@@ -18,7 +18,7 @@
     * **[thresholdImage](Understanding-the-Camera-Project#2-thresholdimage)**
     * **[identifyParticles](Understanding-the-Camera-Project#3-identifyparticles)**
     * **[drawParticleBox](Understanding-the-Camera-Project#4-drawparticlebox)**
-* **[UpdateCam](Understanding-the-Camera-Project#1-updatecam)**
+* **[UpdateCam](Understanding-the-Camera-Project#updatecam)**
 
 ##Overview
 This guide walks through the [Camera](https://github.com/CMUFeiyue/Feiyue_2016/tree/master/Camera) project. It explains all the code, as well as how it could be extended if necessary.
