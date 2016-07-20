@@ -241,8 +241,7 @@ NIVision.imaqColorThreshold(thresholdedImg, inputImg, 255,
 
 Lastly, it returns the resulting image.
 ```java
-	return thresholdedImg;
-}
+return thresholdedImg;
 ```
 
 ####3. identifyParticles
@@ -257,49 +256,67 @@ It creates a new array of filter criteria with only one element.
 NIVision.ParticleFilterCriteria2 filterCriteria[] = new NIVision.ParticleFilterCriteria2[1];
 ```
 
-It creates the only element in the ```filterCriteria``` array. It dictates that the parameter being used is the percent area of the particle with respect to the whole image using ```NIVision.MeasurementType.MT_AREA_BY_IMAGE_AREA```. It also passes in the targets ```minPercentArea``` as the lower bound to the range of accepted area percentages. It uses 100 as an upper bound, so particles cannot be "too large". The last two paraterers, both zero, mean that the measurement is in uncalibrated pixels (instead of real-world values) and that particles on the border of the image should not be rejected.
+It creates the only element in the ```filterCriteria``` array. It dictates that the parameter being used is the percent area of the particle with respect to the whole image using ```NIVision.MeasurementType.MT_AREA_BY_IMAGE_AREA```. It also passes in the targets ```minPercentArea``` as the lower bound to the range of accepted area percentages. It uses 100 as an upper bound, so particles cannot be "too large". 
+The last two paraterers, both zero, mean that he measurement is in uncalibrated pixels (instead of real-world values) and that particles between the range should be **included**. If the last parameter was a 1, that would mean that all values between the range should be excluded and only particles smaller than ```target.minPercentArea``` or larger than 100% of the image area should be condisidered.
 ```java
 filterCriteria[0] = new NIVision.ParticleFilterCriteria2
 			(NIVision.MeasurementType.MT_AREA_BY_IMAGE_AREA, target.minPercentArea, 100.0, 0, 0);
 ```
 
+It then creates the ```filterOptions```. All the parameters are values of 0 or 1, effectively acting like a boolean true or false. In order, the parameters mean 
+1. **keep** only the particles that fit the criteria (a value of 1 would remove only those that do)
+2. do not reject particles at the border
+3. fill holes within the particles
+4. use 8-connectivity, where pixels on the diagonal are considered neighbors (a value of 0 would indicate the use of 4-connectivity in which neighbors are only those pixels directly up, down, left and right from a pixel)
 
 ```java
-public ArrayList<Particle> identifyParticles(Image inputImg, Target target) {
-		
-		
-		
-		
-		NIVision.ParticleFilterOptions2 filterOptions = new NIVision.ParticleFilterOptions2(0,0,1,1);
+NIVision.ParticleFilterOptions2 filterOptions = new NIVision.ParticleFilterOptions2(0,0,1,1);
+```
 
-		int imaqError = NIVision.imaqParticleFilter4(filteredImg, inputImg, filterCriteria, 
-														filterOptions, null);
+It then calls ```imaqParticleFilter4``` with the options and criteria just created and stores the returned error.
+```java
+int imaqError = NIVision.imaqParticleFilter4(filteredImg, inputImg, filterCriteria, filterOptions, null);
+```
 
-		int numParticles = NIVision.imaqCountParticles(filteredImg, 1);
-		
-		ArrayList<Particle> particles = new ArrayList<Particle>();
-		
-		//properties of the particle that should be measured and stored in a Particle instance
-		NIVision.MeasurementType[] imaqProperties = 
-			{ 	NIVision.MeasurementType.MT_AREA_BY_IMAGE_AREA,
-				NIVision.MeasurementType.MT_AREA,
-				NIVision.MeasurementType.MT_FIRST_PIXEL_X,
-				NIVision.MeasurementType.MT_FIRST_PIXEL_X,
-				NIVision.MeasurementType.MT_BOUNDING_RECT_HEIGHT,
-				NIVision.MeasurementType.MT_BOUNDING_RECT_WIDTH		};
-		
-		//the properties of a particle in order (areaPercent, area, x, y, width and height)
-		double[] parProperties = new double[6];
-		
-		for(int particleIndex = 0; particleIndex < numParticles; particleIndex++){
-			for(int property = 0; property < imaqProperties.length; property++) {
-				parProperties[property] = 
-						NIVision.imaqMeasureParticle
-							(filteredImg, particleIndex, 0, imaqProperties[property]);
-			}
-			Particle par = new Particle(parProperties);
-			particles.add(par);
-		}
-		
-		return particles;
+Once the particles are identified, ```imaqCountParticles``` is called to see how many were found.
+```java
+int numParticles = NIVision.imaqCountParticles(filteredImg, 1);
+```
+
+A new ```ArrayList``` is declared to store the attributes of all the particles found.
+```java
+ArrayList<Particle> particles = new ArrayList<Particle>();
+```
+
+Measurements of interest are established so that the values can be determined for every particle.
+```java
+//properties of the particle that should be measured and stored in a Particle instance
+NIVision.MeasurementType[] imaqProperties = 
+	{ 	NIVision.MeasurementType.MT_AREA_BY_IMAGE_AREA,
+		NIVision.MeasurementType.MT_AREA,
+		NIVision.MeasurementType.MT_FIRST_PIXEL_X,
+		NIVision.MeasurementType.MT_FIRST_PIXEL_X,
+		NIVision.MeasurementType.MT_BOUNDING_RECT_HEIGHT,
+		NIVision.MeasurementType.MT_BOUNDING_RECT_WIDTH		};		
+```
+
+Then, for each particle found, each of the measurements of interest are taken and stored inside an instance of the ```Particle``` class discussed earlier. The instance is then added to the ```ArrayList``` of particles.
+```java
+//the properties of a particle in order (areaPercent, area, x, y, width and height)
+double[] parProperties = new double[6];
+
+for(int particleIndex = 0; particleIndex < numParticles; particleIndex++){
+	for(int property = 0; property < imaqProperties.length; property++) {
+		parProperties[property] = 
+				NIVision.imaqMeasureParticle
+					(filteredImg, particleIndex, 0, imaqProperties[property]);
+	}
+	Particle par = new Particle(parProperties);
+	particles.add(par);
+}
+```
+
+The list of particles is returned.
+```java
+return particles;
 ```
