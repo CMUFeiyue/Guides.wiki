@@ -260,7 +260,7 @@ It creates the only element in the ```filterCriteria``` array. It dictates that 
 The last two paraterers, both zero, mean that he measurement is in uncalibrated pixels (instead of real-world values) and that particles between the range should be **included**. If the last parameter was a 1, that would mean that all values between the range should be excluded and only particles smaller than ```target.minPercentArea``` or larger than 100% of the image area should be condisidered.
 ```java
 filterCriteria[0] = new NIVision.ParticleFilterCriteria2
-			(NIVision.MeasurementType.MT_AREA_BY_IMAGE_AREA, target.minPercentArea, 100.0, 0, 0);
+	(NIVision.MeasurementType.MT_AREA_BY_IMAGE_AREA, target.minPercentArea, 100.0, 0, 0);
 ```
 
 It then creates the ```filterOptions```. All the parameters are values of 0 or 1, effectively acting like a boolean true or false. In order, the parameters mean 
@@ -275,7 +275,8 @@ NIVision.ParticleFilterOptions2 filterOptions = new NIVision.ParticleFilterOptio
 
 It then calls ```imaqParticleFilter4``` with the options and criteria just created and stores the returned error.
 ```java
-int imaqError = NIVision.imaqParticleFilter4(filteredImg, inputImg, filterCriteria, filterOptions, null);
+int imaqError = 
+	NIVision.imaqParticleFilter4(filteredImg, inputImg, filterCriteria, filterOptions, null);
 ```
 
 Once the particles are identified, ```imaqCountParticles``` is called to see how many were found.
@@ -290,7 +291,6 @@ ArrayList<Particle> particles = new ArrayList<Particle>();
 
 Measurements of interest are established so that the values can be determined for every particle.
 ```java
-//properties of the particle that should be measured and stored in a Particle instance
 NIVision.MeasurementType[] imaqProperties = 
 	{ 	NIVision.MeasurementType.MT_AREA_BY_IMAGE_AREA,
 		NIVision.MeasurementType.MT_AREA,
