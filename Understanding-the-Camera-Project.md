@@ -15,9 +15,9 @@
   * **[VisionProcessor Init](Understanding-the-Camera-Project#visionprocessor-init)**
   * **[Vision Pipeline](Understanding-the-Camera-Project#vision-pipeline)**
     * **[resizeImage](Understanding-the-Camera-Project#1-resizeimage)**
-    * **[thresholdImage](Understanding-the-Camera-Project#1-thresholdimage)**
-    * **[identifyParticles](Understanding-the-Camera-Project#1-identifyparticles)**
-    * **[drawBoundingBox](Understanding-the-Camera-Project#1-drawboundingbox)**
+    * **[thresholdImage](Understanding-the-Camera-Project#2-thresholdimage)**
+    * **[identifyParticles](Understanding-the-Camera-Project#3-identifyparticles)**
+    * **[drawBoundingBox](Understanding-the-Camera-Project#4-drawboundingbox)**
 * **[UpdateCam](Understanding-the-Camera-Project#1-updatecam)**
 
 ##Overview
