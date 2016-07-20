@@ -195,7 +195,12 @@ public Image findTarget(Image inputImg, Target target) {
 ```
 
 ####1. resizeImage
-```resizeImage``` first creates a new ```NIVision Image``` in which to store the result and calls it ```scaledImg```. Note that the ```ImageType``` of this image must be RGB.
+```resizeImage``` takes in an image, a scale for the x dimension and a scale for the y dimension.
+```java
+public Image resizeImage(Image inputImg, int xscale, int yscale)
+```
+
+It first creates a new ```NIVision Image``` in which to store the result and calls it ```scaledImg```. Note that the ```ImageType``` of this image must be RGB.
 
 ```java
 Image scaledImg = NIVision.imaqCreateImage(ImageType.IMAGE_RGB, 0);
@@ -226,7 +231,12 @@ return scaledImg;
 ```
 
 ####2. thresholdImage
-```thresholdImage``` first creates a new ```NIVision Image``` in which to store the result and calls it ```thresholdedImg```. Note that the ```ImageType``` of this is ```U8```, which means it is a binary (black and white) image.
+```thresholdImage``` takes in an image and a target of interest.
+```java
+public Image thresholdImage(Image inputImg, Target target)
+```
+
+It first creates a new ```NIVision Image``` in which to store the result and calls it ```thresholdedImg```. Note that the ```ImageType``` of this is ```U8```, which means it is a binary (black and white) image.
 
 ```java
 Image thresholdedImg = NIVision.imaqCreateImage(ImageType.IMAGE_U8, 0);
@@ -245,7 +255,12 @@ return thresholdedImg;
 ```
 
 ####3. identifyParticles
-```identifyParticles``` first creates a new ```NIVision Image``` in which to store the result and calls it ```filteredImg```. Note that the ```ImageType``` of this is ```U8```, which means it is a binary (black and white) image.
+```identifyParticles``` takes in an image and a target of interest.
+```java
+public ArrayList<Particle> identifyParticles(Image inputImg, Target target) 
+```
+
+It first creates a new ```NIVision Image``` in which to store the result and calls it ```filteredImg```. Note that the ```ImageType``` of this is ```U8```, which means it is a binary (black and white) image.
 
 ```java
 Image filteredImg = NIVision.imaqCreateImage(ImageType.IMAGE_U8, 0);
@@ -322,6 +337,11 @@ return particles;
 ```
 
 ####4. drawParticleBox
+```drawParticleBox``` takes in an image and a list of particles.
+```java
+public Image drawParticleBox(Image inputImg, ArrayList<Particle> particles) 
+```
+
 If there were particles found, ```drawParticleBox``` creates a new ```NIVision Image``` in which to store the result and calls it ```boundedImg```. Note that the ```ImageType``` of this image must be RGB.
 
 ```java
