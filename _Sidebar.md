@@ -13,3 +13,4 @@
 
 * **Extras**
   * **[Common Problems](https://github.com/CMUFeiyue/Guides/wiki/Common-Problems)**
+  * **[Documenting Your Work](https://github.com/CMUFeiyue/Guides/wiki/Documenting-your-work)**
