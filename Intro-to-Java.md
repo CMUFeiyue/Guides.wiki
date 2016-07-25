@@ -12,7 +12,6 @@
   * **[Setter](Intro-to-Java#setter)**
   * **[General](Intro-to-Java#general)**
 * **[Using a Class](Intro-to-Java#using-a-class)**
-* **[Style](Intro-to-Java#style)**
 
 ##Overview
 This guide describes the peculiarities of java. It is intended for those who have programmed before, and therefore know basic concepts such as common data types (such as integers and booleans), structures (such as arrays) and control flow (like for and while loops). If you've never programmed before, Code Academy has a great [Introduction to Java course](https://www.codecademy.com/learn/learn-java) that starts you off with the basics.
