@@ -9,7 +9,7 @@ These are here to help you understand the existing code base, learn how contribu
 - Read through the [Github](https://github.com/CMUFeiyue/Guides/wiki/Github-Guide) and [Eclipse](https://github.com/CMUFeiyue/Guides/wiki/Eclipse-Guide) guides
 - Create a Command Based Robot project and name it `<your name>CBRProject`. You don't have to make the commands or subsystems just yet.
 - Push your project to the Feiyue_2016 github repository
-- Read through the [Intro to Java](https://github.com/CMUFeiyue/Guides/wiki/Intro-to-Java) and [Command Based Project Outline](https://github.com/CMUFeiyue/Guides/wiki/Command-Based-Project-Outline) guides and absorb as much of them as you can.
+- Read through the [Intro to Java](https://github.com/CMUFeiyue/Guides/wiki/Intro-to-Java) and [Command Based Outline](https://github.com/CMUFeiyue/Guides/wiki/Command-Based-Outline) guides and absorb as much of them as you can.
 - Work through the [Programming the Robot](https://github.com/CMUFeiyue/Guides/wiki/Programming-the-Robot) guide. At the end of this, you should have code in your CBRProject that spins a motor on a joystick button press.
 - Look at the [Running your Code](https://github.com/CMUFeiyue/Guides/wiki/Running-Your-Code) guide for details on how to test your code.
 
