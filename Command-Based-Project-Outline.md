@@ -1,11 +1,11 @@
-* **[Overview](Programming-the-Robot#overview)**
-* **[Command Based Project Outline](Programming-the-Robot#command-based-project-outline)**
-  * **[RobotMap](Programming-the-Robot#robotmap)**
-  * **[Subsystems](Programming-the-Robot#subsystems)**
-  * **[Robot](Programming-the-Robot#robot)**
-  * **[Commands](Programming-the-Robot#commands)**
-  * **[OI(Operator Interface)](Programming-the-Robot#oi-operator-interface)**
-* **[Analogy](Programming-the-Robot#analogy)**
+* **[Overview](Command-Based-Project-Outline#overview)**
+* **[Command Based Project Outline](Command-Based-Project-Outline#command-based-project-outline)**
+  * **[RobotMap](Command-Based-Project-Outline#robotmap)**
+  * **[Subsystems](Command-Based-Project-Outline#subsystems)**
+  * **[Robot](Command-Based-Project-Outline#robot)**
+  * **[Commands](Command-Based-Project-Outline#commands)**
+  * **[OI(Operator Interface)](Command-Based-Project-Outline#oi-operator-interface)**
+* **[Analogy](Command-Based-Project-Outline#analogy)**
 
 ##Overview
 This guide goes over the general structure of a Command Based robot. It discusses the purposes of each portion of the robot and how it interacts with the rest of the system.
