@@ -20,3 +20,4 @@ These are here to help you understand the existing code base, learn how contribu
 
 ## Extras:
 - If you ever encounter problems, take a look at the [Common Problems](https://github.com/CMUFeiyue/Guides/wiki/Common-Problems) guide.
+- For more information about proper documenting and logging please see [Documenting Your Work](https://github.com/CMUFeiyue/Guides/wiki/Documenting-your-work)
