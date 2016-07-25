@@ -1,4 +1,6 @@
-#Welcome to the Guides wiki!
+#Welcome to the Guides
+
+These are here to help you understand the existing code base, learn how contribute your own code, and keep all your work tidy.
 
 Getting Started:
 - Read through the [Github](https://github.com/CMUFeiyue/Guides/wiki/Github-Guide) and [Eclipse](https://github.com/CMUFeiyue/Guides/wiki/Eclipse-Guide) guides
