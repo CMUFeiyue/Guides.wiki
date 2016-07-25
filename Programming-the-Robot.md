@@ -274,7 +274,7 @@ Create two commands named `DriveForward` and `DriveBackward`.
 30  } 
 ```
 
-Import the Robot class.
+Add the following line to import the `Robot` class.
 ```java
 4   import org.usfirst.frc.team3504.robot.Robot;
 ```
