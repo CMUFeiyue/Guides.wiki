@@ -2,6 +2,8 @@
 
 These are here to help you understand the existing code base, learn how contribute your own code, and keep all your work tidy.
 
+If you ever encounter problems, take a look at the [Common Problems](https://github.com/CMUFeiyue/Guides/wiki/Common-Problems) guide.
+
 ## Prologue:
 - If you are working on a personal machine and want to get all the required tools, follow the [Installation Guide](https://github.com/CMUFeiyue/Guides/wiki/Installation-Guide). It'll walk you through getting set up.
 
@@ -15,5 +17,3 @@ These are here to help you understand the existing code base, learn how contribu
 
 ## Some More Advanced Stuff:
 - [The Camera Project](https://github.com/CMUFeiyue/Guides/wiki/The-Camera-Project) goes over the entire camera and computer vision project line by line. If you want to get into using computer vision to assist your robot, this is a good place to start.
-
-If you ever encounter problems, take a look at the [Common Problems](https://github.com/CMUFeiyue/Guides/wiki/Common-Problems) guide.
