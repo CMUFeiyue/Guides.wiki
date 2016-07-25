@@ -10,7 +10,7 @@
 ##Overview
 This guide goes over the general structure of a Command Based robot. It discusses the purposes of each portion of the robot and how it interacts with the rest of the system.
 
-##Command Based Project Outline
+##Command Based Outline
 Below is a brief overview of the 5 components to the Command based model which we will be using. We’ll go over each component in more detail (and with more code examples) later.
 
 ###RobotMap
