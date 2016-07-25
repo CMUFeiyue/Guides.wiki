@@ -58,7 +58,7 @@ Below is the full class, each part of which will be addressed in the following s
 ```
 
 ##Comments
-The syntax for comments is pretty simple and is illustrated below. Java supports single line comments with ```//``` and multiline comments with ```/* <insert comment here> */```.
+The syntax for comments is pretty simple and is illustrated below. Java supports single line comments with `//` and multiline comments with `/* <insert comment here> */`.
 
 ```java
 // This here is a comment.
@@ -71,7 +71,7 @@ The syntax for comments is pretty simple and is illustrated below. Java supports
 ```
 
 ##Blocks
-Blocking is extremely important in Java, as it allows programmers to split their code into sections. A block is indicated with curly braces ```{``` and ```}``` as shown below. A block marks the beginning and end of a segment of code. Some examples of segments that require being surrounded by braces are classes, methods, and loops. A variable declared within a block does not extend outside the block that is was declared in, unless otherwise specified. The area of the code in which a variable is declared is referred to as its **scope**.
+Blocking is extremely important in Java, as it allows programmers to split their code into sections. A block is indicated with curly braces `{` and `}` as shown below. A block marks the beginning and end of a segment of code. Some examples of segments that require being surrounded by braces are classes, methods, and loops. A variable declared within a block does not extend outside the block that is was declared in, unless otherwise specified. The area of the code in which a variable is declared is referred to as its **scope**.
 
 ```java
 if(true) {
@@ -91,12 +91,12 @@ if(true) {
 ```
 
 ##Variable Descriptors
-The **scope** or area in which a variable is defined can be modified with the use of block. It is also possible to control scope using descriptors, such as **private** and **public**. A private variable or method can only be accessed (or “seen”) by the class it is contained in. For example, the first and last name fields in the Student class are private and therefore cannot be directly accessed by another class. These variables can only used by the Student class. Public, on the other hand, means that the variable or method is available to all outside classes. The method ```getFirstName``` can be seen and called by any other class, as well as within the Student class.
+The **scope** or area in which a variable is defined can be modified with the use of block. It is also possible to control scope using descriptors, such as **private** and **public**. A private variable or method can only be accessed (or “seen”) by the class it is contained in. For example, the first and last name fields in the Student class are private and therefore cannot be directly accessed by another class. These variables can only used by the Student class. Public, on the other hand, means that the variable or method is available to all outside classes. The method `getFirstName` can be seen and called by any other class, as well as within the Student class.
 
-Another modifier for variables is **static**. This does not change the scope of a variable, but rather marks it as unchanging between different instances of the class. In the Student class example ```years_required``` is not unique between students. All the students created, no matter their name, email or current year have the same number of years of school to complete. This variable can still be modified, but will always contain the same value for all instances of the Student class.
+Another modifier for variables is **static**. This does not change the scope of a variable, but rather marks it as unchanging between different instances of the class. In the Student class example `years_required` is not unique between students. All the students created, no matter their name, email or current year have the same number of years of school to complete. This variable can still be modified, but will always contain the same value for all instances of the Student class.
 
 ##Class Declaration
-To create a new class, simply declare it as shown. ```Public``` states that outside code will be able to see the existence of this new class. ```Class```, obviously, marks it as a class. The last string is the name of the class, in this case ```Student```. 
+To create a new class, simply declare it as shown. `Public` states that outside code will be able to see the existence of this new class. `Class`, obviously, marks it as a class. The last string is the name of the class, in this case `Student`. 
 
 ```java
 1   public class Student {
@@ -174,6 +174,3 @@ To create a new instance of a class (or **instantiate** it) simply declare a new
 14      }
 15  }
 ```
-
-##Style
-TODO: actually write this
