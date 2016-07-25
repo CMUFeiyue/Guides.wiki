@@ -1,10 +1,11 @@
-* **[Overview](Programming-the-Robot#overview)** *
+* **[Overview](Programming-the-Robot#overview)**
 * **[Command Based Project Outline](Programming-the-Robot#command-based-project-outline)**
   * **[RobotMap](Programming-the-Robot#robotmap)**
   * **[Subsystems](Programming-the-Robot#subsystems)**
   * **[Robot](Programming-the-Robot#robot)**
   * **[Commands](Programming-the-Robot#commands)**
   * **[OI(Operator Interface)](Programming-the-Robot#oi-operator-interface)**
+* **[Analogy](Programming-the-Robot#analogy)**
 
 ##Overview
 This guide goes over the general structure of a Command Based robot. It discusses the purposes of each portion of the robot and how it interacts with the rest of the system.
@@ -38,3 +39,10 @@ Below is a brief overview of the 5 components to the Command based model which w
 ###OI (Operator Interface)
 - Declare and instantiate cause and effect of operator actions on the robot.
 
+##Analogy
+To better understand the purpose of each component, image you are a robot we're programming. So what now? 
+
+- Well, a good example of a **subsystem** might be your arm. Each joint is like a motor – your shoulder, elbow and wrist. Your arm is what is responsible for those joints, and knows how to make them move in a particular way – raise the entire arm up, rotate your wrist, etc.
+- The **robot**, or you, need to be aware that you have an arm so that you can use it. You also need to know where your arm is and how to communicate with it, which is what **robotMap** does.
+- What if someone tosses you a ball? You think, I should move my arm in this way to catch the ball, and your brain sends that message to your arm to execute. You need a **command** (maybe "move arm"), telling the arm to raise the entire arm up and then rotate your wrist.
+- Before they throw the ball, they might say, "catch!". This is the signal for your brain to start your "move arm" command to get your arm in place. This is kind of like the **OI** reacting to a button press.
