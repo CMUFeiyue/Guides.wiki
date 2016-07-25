@@ -1,4 +1,5 @@
-* **[Installation Guide](https://github.com/CMUFeiyue/Guides/wiki/Installation-Guide)**
+* **Prologue**
+  * **[Installation Guide](https://github.com/CMUFeiyue/Guides/wiki/Installation-Guide)**
 * **Getting Started**
   * **[Github](https://github.com/CMUFeiyue/Guides/wiki/Github-Guide)**
   * **[Eclipse](https://github.com/CMUFeiyue/Guides/wiki/Eclipse-Guide)**
@@ -10,4 +11,5 @@
 * **Some More Advanced Stuff**
   * **[The Camera Project](https://github.com/CMUFeiyue/Guides/wiki/The-Camera-Project)**
 
-* **[Common Problems](https://github.com/CMUFeiyue/Guides/wiki/Common-Problems)**
+* **Extras**
+  * **[Common Problems](https://github.com/CMUFeiyue/Guides/wiki/Common-Problems)**
