@@ -1,1 +1,1 @@
-TODO: Actually write this.
+If you've never programmed before, Code Academy has a great [Introduction to Java course](https://www.codecademy.com/learn/learn-java) that starts you off with the basics. If you are familiar with programming, but have never written Java, please refer to the [Intro to Java](https://github.com/CMUFeiyue/Guides/wiki/Intro-to-Java) guide provided here.
