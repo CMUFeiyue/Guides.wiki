@@ -2,6 +2,9 @@
 
 These are here to help you understand the existing code base, learn how contribute your own code, and keep all your work tidy.
 
+Prologue:
+- If you are working on a personal machine and want to get all the required tools, follow the [Installation Guide](https://github.com/CMUFeiyue/Guides/wiki/Installation-Guide). It'll walk you through getting set up.
+
 Getting Started:
 - Read through the [Github](https://github.com/CMUFeiyue/Guides/wiki/Github-Guide) and [Eclipse](https://github.com/CMUFeiyue/Guides/wiki/Eclipse-Guide) guides
 - Create a Command Based Robot project and name it `<your name>CBRProject`. You don't have to make the commands or subsystems just yet.
