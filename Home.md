@@ -13,7 +13,7 @@ Getting Started:
 - Work through the [Programming the Robot](https://github.com/CMUFeiyue/Guides/wiki/Programming-the-Robot) guide. At the end of this, you should have code in your CBRProject that spins a motor on a joystick button press.
 - Look at the [Running your Code](https://github.com/CMUFeiyue/Guides/wiki/Running-Your-Code) guide for details on how to test your code.
 
-Some more advanced stuff:
+Some More Advanced Stuff:
 - [The Camera Project](https://github.com/CMUFeiyue/Guides/wiki/The-Camera-Project) goes over the entire camera and computer vision project line by line. If you want to get into using computer vision to assist your robot, this is a good place to start.
 
 If you ever encounter problems, take a look at the [Common Problems](https://github.com/CMUFeiyue/Guides/wiki/Common-Problems) guide.
