@@ -44,7 +44,7 @@ Any subsequent code additions will continue to reference the original line numbe
 
 Add a comment to line 3.
 ```java
-3   }  \\ end of main method.
+3   }  // end of main method.
 ```
 
 The final code should look like this:
@@ -52,7 +52,7 @@ The final code should look like this:
 1   public static main(String [] args) {
 2       System.out.println("Hello there");
 3       System.out.println("How are you?");
-4   } \\ end of main method
+4   } // end of main method
 ```
 
 ##Command Based Project Outline
@@ -85,9 +85,9 @@ Below is a brief overview of the 5 components to the Command based model which w
 - Declare and instantiate cause and effect of operator actions on the robot.
 
 ##RobotMap.java
-The ```RobotMap``` class is for specifying the port for each component that is going to be use. For this project we will use a Joystick and a Motor. Our ports of each component are 1 for the Joystick and 1 for the Motor. Is important for you to know in what port is your components connected to.   
+The `RobotMap` class is for specifying the port for each component that is going to be use. For this project we will use a Joystick and a Motor. Our ports of each component are 1 for the Joystick and 1 for the Motor. Is important for you to know in what port is your components connected to.   
 
-When the ```RobotMap``` class is first created, it contains the following code. Some of the comments have been omitted to conserve space. Feel free to delete any of the auto-generated comments, or refer to them for more information.
+When the `RobotMap` class is first created, it contains the following code. Some of the comments have been omitted to conserve space. Feel free to delete any of the auto-generated comments, or refer to them for more information.
 
 ```java
 1    //RobotMap.java
@@ -113,7 +113,7 @@ Add the following lines to initialize the joystick and motor objects.
 ```
 
 ##Subsystem
-Create a subsystem called ```DriveMotor```. It should auto-generate the following code.
+Create a subsystem called `DriveMotor`. It should auto-generate the following code.
 ```java
 1   //Motor.java
 2   package org.usfirst.frc.team3504.robot.subsystems;
@@ -128,25 +128,25 @@ Create a subsystem called ```DriveMotor```. It should auto-generate the followin
 11  }
 ```
 
-Import the ```RobotMap``` and the type of motor that you want to use. We will be using ```CANTalon```.
+Import the `RobotMap` and the type of motor that you want to use. We will be using `CANTalon`.
 ```java
 5.1 import org.usfirst.frc.team3504.robot.RobotMap;
 5.2 import edu.wpi.first.wpilibj.CANTalon;
 ```
 
-Initialize a motor object inside the ```DriveMotor``` class. In this example it is called motor.
+Initialize a motor object inside the `DriveMotor` class. In this example it is called motor.
 ```java
 7.1 private static CANTalon motor;
 ```
 
-Make a constructor in the ```DriveMotor``` class under the last statement and declare the motor within.
+Make a constructor in the `DriveMotor` class under the last statement and declare the motor within.
 ```java
 7.2 public DriveMotor() {
 7.3     motor = new CANTalon(RobotMap.MOTOR_PORT);
 7.4 }
 ```
 
-Create methods that represent actions within the ```DriveMotor``` class. The ```motor.set()``` method has one parameter -- the percentage of power being sent to the motor, where 1 = 100%.
+Create methods that represent actions within the `DriveMotor` class. The `motor.set()` method has one parameter -- the percentage of power being sent to the motor, where 1 = 100%.
 ```java
 7.5  // spins the motor forward
 7.6  public void forward() {
@@ -166,7 +166,7 @@ Create methods that represent actions within the ```DriveMotor``` class. The ```
 
 ##Robot.java
 
-**Remove lines 8, 9, 15 and 24 from the code. They are marked with ```>>>```**
+**Remove lines 8, 9, 15 and 24 from the code. They are marked with `>>>`**
 
 ```java
 1    //Robot.java
@@ -228,18 +228,18 @@ Create methods that represent actions within the ```DriveMotor``` class. The ```
 57   }
 ```
 
-Import the ```DriveMotor``` subsystem you just created.
+Import the `DriveMotor` subsystem you just created.
 ```java
 12   import org.usfirst.frc.team3504.robot.subsystems.DriveMotor;
 ```
 
-Initialize the ```DriveMotor``` subsystem in the ```Robot``` class.
+Initialize the `DriveMotor` subsystem in the `Robot` class.
 ```java
 17  public static final DriveMotor DRIVEMOTOR = new DriveMotor();
 ```
 
 ##Command
-Create two commands named ```DriveForward``` and ```DriveBackward```.
+Create two commands named `DriveForward` and `DriveBackward`.
 
 ```java
 1   package org.usfirst.frc.team3504.robot.commands;
@@ -249,7 +249,7 @@ Create two commands named ```DriveForward``` and ```DriveBackward```.
 5   public class DriveForward extends Command {
 6   
 7       public DriveForward() {
-8          requires(Robot.exampleSubsystem);
+8          
 9       }
 10  
 11      protected void initialize() {
@@ -279,7 +279,7 @@ Import the Robot class.
 4   import org.usfirst.frc.team3504.robot.Robot;
 ```
 
-Change the ```requires``` within the constructor to require the ```DriveMotor``` subsystem.
+Change the `requires` within the constructor to require the `DriveMotor` subsystem.
 
 ```java
 8  requires(Robot.DRIVEMOTOR);
@@ -296,7 +296,7 @@ In the method end, make sure to stop the robot so that it doesn’t run forever.
 ```
 
 ##OI.java
-**Remove line 5 from the code. It is marked with ```>>>```**
+**Remove line 5 from the code. It is marked with `>>>`**
 
 ```java
 1    //IO.java
