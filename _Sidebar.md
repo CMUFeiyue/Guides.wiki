@@ -1,3 +1,4 @@
+* **[Home](https://github.com/CMUFeiyue/Guides/wiki)**
 * **Prologue**
   * **[Installation Guide](https://github.com/CMUFeiyue/Guides/wiki/Installation-Guide)**
 * **Getting Started**
