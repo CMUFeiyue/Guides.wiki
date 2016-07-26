@@ -3,6 +3,7 @@
 * **[Java and Object Oriented Programming](Intro-to-Java#java-and-object-oriented-programming)**
 * **[Comments](Intro-to-Java#comments)**
 * **[Blocks](Intro-to-Java#blocks)**
+* **[White Space](Intro-to-Java#white-space)**
 * **[Variable Descriptors](Intro-to-Java#variable-descriptors)**
 * **[Class Declaration](Intro-to-Java#class-declaration)**
 * **[Methods](Intro-to-Java#methods)**
@@ -88,6 +89,9 @@ if(true) {
 
 // Code here is outside the block
 ```
+
+##White Space
+Each line in Java should end with a `;`, unless it is the beginning of a block. This signifies that a line is completed and java can progress to the next new instruction. Unlike Python, java does not depend on spacing. As long as you have `;`, `{` and `}` all in the right places to denote new instruction beginnings and blocks, java will interpret your code correctly. It is **highly** advised though, that you follow spacing standards to aid in code legibility. New instructions should start on a new line, and any code within a block should be tabbed in. If there is a block inside a block, the tabbing should nest as well.
 
 ##Variable Descriptors
 The **scope** or area in which a variable is defined can be modified with the use of block. It is also possible to control scope using descriptors, such as **private** and **public**. A private variable or method can only be accessed (or “seen”) by the class it is contained in. For example, the first and last name fields in the Student class are private and therefore cannot be directly accessed by another class. These variables can only used by the Student class. Public, on the other hand, means that the variable or method is available to all outside classes. The method `getFirstName` can be seen and called by any other class, as well as within the Student class.
