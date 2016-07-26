@@ -1,7 +1,7 @@
 **[Programming the Robot](Programming-the-Robot)**
 * **[Overview](Programming-the-Robot#overview)**
   * **[Using this Guide](Programming-the-Robot#using-this-guide)**
-  * **[Opening the Code](https://github.com/CMUFeiyue/Guides/wiki/Programming-the-Robot/_edit#opening-the-code)
+  * **[Opening the Code](https://github.com/CMUFeiyue/Guides/wiki/Programming-the-Robot/_edit#opening-the-code)**
 * **[RobotMap.java](Programming-the-Robot#robotmapjava)**
 * **[Subsystem](Programming-the-Robot/#subsystem)**
 * **[Robot.java](Programming-the-Robot#robotjava)**
