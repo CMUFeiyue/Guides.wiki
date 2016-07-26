@@ -13,6 +13,7 @@ These are here to help you understand the existing code base, learn how contribu
 - Work through the [Programming the Robot](https://github.com/CMUFeiyue/Guides/wiki/Programming-the-Robot) guide. At the end of this, you should have code in your CBRProject that spins a motor on a joystick button press.
 - The Feiyue_2016 github has a project called [FirstCBRProjectExample](https://github.com/CMUFeiyue/Feiyue_2016/tree/master/FirstCBRProjectExample). This is what your code should look like when you're done.
 - Look at the [Running your Code](https://github.com/CMUFeiyue/Guides/wiki/Running-Your-Code) guide for details on how to test your code.
+- Once you're done with this section, fill out this [form](https://docs.google.com/a/andrew.cmu.edu/forms/d/e/1FAIpQLSdvTJOHPErDEC9gIdl0XX1WBhrQnw7SAYOkuDyaoNhF-b5eFg/viewform) so we can get a feel for how much you understand.
 
 ## Some More Advanced Stuff:
 - [Driving the Chassis](https://github.com/CMUFeiyue/Guides/wiki/Driving-the-Chassis) details how to extend your first project into one that drives the entire chassis. This means more motors and more fun.
