@@ -35,9 +35,12 @@ This is the default layout of your workspace. It is separated into several diffe
 [[https://github.com/CMUFeiyue/Guides/blob/master/images/eclipse/layout01.png]]
 
 The package explorer allows you to see all the projects contained in this workspace.
-A. Click on the **arrows** to expand a project or package
-B. Code in Java is organized in a hierarchy of containers. A **Project** is top level container that holds all the code for any particular task. It contains **Packages** which in turn contain **Classes**. 
-C. A **Class** is what contains your actual code. Double click on any class to open it.
+
+<ol type="A">
+  <li>Click on the **arrows** to expand a project or package</li>
+  <li>Code in Java is organized in a hierarchy of containers. A **Project** is top level container that holds all the code for any particular task. It contains **Packages** which in turn contain **Classes**. </li>
+  <li>A **Class** is what contains your actual code. Double click on any class to open it.</li>
+</ol>
 
 For more information on this structure, please refer to the Intro to Java guide.
 
