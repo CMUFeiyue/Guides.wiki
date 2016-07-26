@@ -1,3 +1,4 @@
+**[Command Based Outline](https://github.com/CMUFeiyue/Guides/wiki/Command-Based-Outline)**
 * **[Overview](Command-Based-Outline#overview)**
 * **[Command Based Project Outline](Command-Based-Outline#command-based-project-outline)**
   * **[RobotMap](Command-Based-Outline#robotmap)**
