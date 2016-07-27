@@ -17,7 +17,7 @@ Below is a brief overview of the 5 components to the Command based model which w
 ###RobotMap
 - Specify which motors, sensors, and encoders the robot uses, and in which configuration they are plugged in. 
 - Defines variables so the remainder of the code can use meaningful names instead of just port numbers. 
-- For example, including public static int leftMotor = 1 inside this class would allow you to reference the motor plugged into port 1 as ‘leftMotor’.
+- For example, including `public static int leftMotor = 1` inside this class would allow you to reference the motor plugged into port 1 as `leftMotor`.
 
 ###Subsystems
 - Most complicated component of the Command Based Robot
@@ -33,7 +33,7 @@ Below is a brief overview of the 5 components to the Command based model which w
 ###Commands
 - The actions the robot will perform
 - Calls on the subsystems necessary to complete the action
-- Eg. (the command “driveForward” requires the subsystem “chassis”) 
+- Eg. (the command `driveForward` requires the subsystem `chassis`) 
 - Multiple commands per program
 - Extends Command class
 
