@@ -6,7 +6,7 @@ Before running your code on the robot, you must make sure that all the port valu
 The RoboRIO has an online configuration tool that allows you to view all the motor ports. While connected to the roboRIO, go to [http://roboRIO-9999-FRC.local](http://roboRIO-9999-FRC.local)
 [[https://github.com/CMUFeiyue/Guides/blob/master/images/ports/onlineconfig00.PNG]]
 
-Once there, you can click on the "Talon SRX" icons on the left
+Once there, you can click on the "Talon SRX" icons on the left to view more information about a specific motor. To see determine the corresponding motor on the robot, click the check box next to **Light Device LED** and select **Save**. This will temporarily flash the talon orange at a quicker pace than usual, allowing you to see which motor it is. The device ID is the port number of the motor. Make sure that this matches the code in `RobotMap.java`, so you're spinning the appropriate motor.
 [[https://github.com/CMUFeiyue/Guides/blob/master/images/ports/onlineconfig01.PNG]]
 
 ## Joysticks
