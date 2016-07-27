@@ -10,6 +10,7 @@
   * **[Running your Code](https://github.com/CMUFeiyue/Guides/wiki/Running-Your-Code)**
 
 * **Some More Advanced Stuff**
+  * **[Using a Limit Switch](https://github.com/CMUFeiyue/Guides/wiki/Using-a-Limit-Switch)**
   * **[Driving the Chassis](https://github.com/CMUFeiyue/Guides/wiki/Driving-the-Chassis)**
   * **[The Camera Project](https://github.com/CMUFeiyue/Guides/wiki/The-Camera-Project)**
 
