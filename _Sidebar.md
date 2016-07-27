@@ -16,4 +16,5 @@
 
 * **Extras**
   * **[Common Problems](https://github.com/CMUFeiyue/Guides/wiki/Common-Problems)**
+  * **[Reading an API](https://github.com/CMUFeiyue/Guides/wiki/Reading-an-API)**
   * **[Documenting Your Work](https://github.com/CMUFeiyue/Guides/wiki/Documenting-your-work)**
