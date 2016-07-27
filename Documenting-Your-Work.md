@@ -1,3 +1,12 @@
+**Documenting Your Work**
+* **[Overview](https://github.com/CMUFeiyue/Guides/wiki/Documenting-your-work#overview)**
+* **[Logger](https://github.com/CMUFeiyue/Guides/wiki/Documenting-your-work#logger)**
+* **[Github](https://github.com/CMUFeiyue/Guides/wiki/Documenting-your-work#github)**
+  * **[Issues](https://github.com/CMUFeiyue/Guides/wiki/Documenting-your-work#issues)**
+  * **[Commit Messages](https://github.com/CMUFeiyue/Guides/wiki/Documenting-your-work#commit-messages)**
+* **[Comments](https://github.com/CMUFeiyue/Guides/wiki/Documenting-your-work#comments)**
+
+
 ## Overview
 This guide outlines some methods for proper logging and documenting, to make your code easier to debug, understand and edit.
 
