@@ -148,9 +148,53 @@ public void stop() {
 }
 ```
 ##Robot.java
-Make sure to declare the chassis as a field of `Robot.java` and instantiate it in the constuctor.
+Make sure to declare the chassis as a field of `Robot.java`
+```java
+public static Chassis chassis;
+```
+and instantiate it in the constructor.
+```java
+chassis = new Chassis();
+```
 
 ##Command
-The `DriveByJoystick` command
-##OI.java
+The `DriveByJoystick` command requires the `chassis`.
+```java
+public DriveByJoystick() {
+        requires(Robot.chassis);
+}
+```
 
+The `execute` method gets the position of the joystick using the `OI` and passes it into the `driveByJoystick` method in the `chassis` subsystem.
+```java
+protected void execute() {
+    	Robot.chassis.driveByJoystick
+    		(Robot.oi.getDrivingJoystickY(), Robot.oi.getDrivingJoystickX());
+}
+```
+
+The `end` method calls stop, making sure the joystick no longer controls the robot.
+```java
+protected void end() {
+   	Robot.chassis.stop();
+    	SmartDashboard.putBoolean("Drive by Joystick", false);
+}
+```
+
+##OI.java
+The `OI` declares and instantiates a joystick, using the port determined in `robotMap`.
+```java
+	Joystick drivingStick = new Joystick(RobotMap.JOYSTICK_PORT);
+```
+
+The two methods `getDrivingJoystickY` and `getDrivingJoystickX` get the X and Y displacement of the joystick relative to the center. This is what determines that you've moved the joystick up or to the left. These values are fed through the `driveByJoystick` command into the `arcadeDrive` method of `robotDrive` in the `chassis` subsystem.
+
+```java
+public double getDrivingJoystickY() {
+	return drivingStick.getY();
+}
+
+public double getDrivingJoystickX() {
+	return drivingStick.getX();
+}
+```
