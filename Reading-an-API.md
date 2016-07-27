@@ -1,0 +1,1 @@
+An API (or **Application Program Interface**) is the form of documentation for Java libraries.
