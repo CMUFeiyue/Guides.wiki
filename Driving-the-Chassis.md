@@ -2,6 +2,10 @@
 * **[Overview](Driving-the-Chassis#overview)**
 * **[RobotMap.java](Driving-the-Chassis#robotmapjava)**
 * **[Subsystem](Driving-the-Chassis#subsystem)**
+  * **[Fields](https://github.com/CMUFeiyue/Guides/wiki/Driving-the-Chassis#fields)**
+  * **[Constructor](https://github.com/CMUFeiyue/Guides/wiki/Driving-the-Chassis#constructor)**
+  * **[driveByJoystick](https://github.com/CMUFeiyue/Guides/wiki/Driving-the-Chassis#drivebyjoystick)**
+  * **[stop](https://github.com/CMUFeiyue/Guides/wiki/Driving-the-Chassis#stop)**
 * **[Robot.java](Driving-the-Chassis#robotjava)**
 * **[Command](Driving-the-Chassis#command)**
 * **[OI.java](Driving-the-Chassis#oijava)**
@@ -184,7 +188,7 @@ protected void end() {
 ##OI.java
 The `OI` declares and instantiates a joystick, using the port determined in `robotMap`.
 ```java
-	Joystick drivingStick = new Joystick(RobotMap.JOYSTICK_PORT);
+Joystick drivingStick = new Joystick(RobotMap.JOYSTICK_PORT);
 ```
 
 The two methods `getDrivingJoystickY` and `getDrivingJoystickX` get the X and Y displacement of the joystick relative to the center. This is what determines that you've moved the joystick up or to the left. These values are fed through the `driveByJoystick` command into the `arcadeDrive` method of `robotDrive` in the `chassis` subsystem.
