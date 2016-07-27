@@ -1,4 +1,4 @@
-**Documenting Your Work**
+**[Documenting Your Work](https://github.com/CMUFeiyue/Guides/wiki/Documenting-your-work)**
 * **[Overview](https://github.com/CMUFeiyue/Guides/wiki/Documenting-your-work#overview)**
 * **[Logger](https://github.com/CMUFeiyue/Guides/wiki/Documenting-your-work#logger)**
 * **[Github](https://github.com/CMUFeiyue/Guides/wiki/Documenting-your-work#github)**
