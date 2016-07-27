@@ -17,6 +17,7 @@ These are here to help you understand the existing code base, learn how contribu
 
 ## Some More Advanced Stuff:
 - [Driving the Chassis](https://github.com/CMUFeiyue/Guides/wiki/Driving-the-Chassis) details how to extend your first project into one that drives the entire chassis. This means more motors and more fun.
+- [Using a Limit Switch](https://github.com/CMUFeiyue/Guides/wiki/Using-a-Limit-Switch) explains how to go about modifying subsystems and commands to react to a limit switch.
 - [The Camera Project](https://github.com/CMUFeiyue/Guides/wiki/The-Camera-Project) goes over the entire camera and computer vision project line by line. If you want to get into using computer vision to assist your robot, this is a good place to start.
 - The [ReferenceRobot](https://github.com/CMUFeiyue/Feiyue_2016/tree/master/ReferenceRobot) in the Feiyue_2016 github combines all the components in a project that drives a chassis with a joystick until a limit switch is pressed while running computer vision. You can reference this for information on how to grow your robot project.
 
