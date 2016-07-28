@@ -13,6 +13,7 @@
   * **[Using a Limit Switch](https://github.com/CMUFeiyue/Guides/wiki/Using-a-Limit-Switch)**
   * **[Driving the Chassis](https://github.com/CMUFeiyue/Guides/wiki/Driving-the-Chassis)**
   * **[The Camera Project](https://github.com/CMUFeiyue/Guides/wiki/The-Camera-Project)**
+  * **[Determining Port Numbers](https://github.com/CMUFeiyue/Guides/wiki/Determining-Port-Numbers)**
 
 * **Extras**
   * **[Common Problems](https://github.com/CMUFeiyue/Guides/wiki/Common-Problems)**
