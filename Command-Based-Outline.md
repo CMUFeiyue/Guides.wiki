@@ -7,6 +7,7 @@
   * **[Commands](Command-Based-Outline#commands)**
   * **[OI(Operator Interface)](Command-Based-Outline#oi-operator-interface)**
 * **[Analogy](Command-Based-Outline#analogy)**
+* **[The Scheduler](Command-Based-Outline#the-scheduler)**
 
 ##Overview
 This guide goes over the general structure of a Command Based robot. It discusses the purposes of each portion of the robot and how it interacts with the rest of the system.
@@ -47,3 +48,6 @@ To better understand the purpose of each component, image you are a robot we're 
 - The **robot**, or you, need to be aware that you have an arm so that you can use it. You also need to know where your arm is and how to communicate with it, which is what **robotMap** does.
 - What if someone tosses you a ball? You think, I should move my arm in this way to catch the ball, and your brain sends that message to your arm to execute. You need a **command** (maybe "move arm"), telling the arm to raise the entire arm up and then rotate your wrist.
 - Before they throw the ball, they might say, "catch!". This is the signal for your brain to start your "move arm" command to get your arm in place. This is kind of like the **OI** reacting to a button press.
+
+##The Scheduler
+The FRC website has a (scheduling commands)[https://wpilib.screenstepslive.com/s/4485/m/13809/l/599745-scheduling-commands] article that details the `Scheduler` construction and what gets run when your robot is enabled. The robot has four modes &ndash; autonomous enabled, teleoperated enabled, test enabled and disabled. During any of the enabled modes, the appropriate `init` and `periodic` methods are called from `Robot.java`. For example, when enabling autonomous mode, the robot will first run `autonomousInit` once, and then proceed to call `autonomousPeriodic` at regular time intervals. The call to `Scheduler.getInstance().run()` cycles through all the current commands, runs their `execute` method, and then check `isFinished`. If `isFinished` returns true, the command gets removed from the list of current commands. If no currently running command requires a particular subsystem (for example nothing is using the robot arm), the `default` command (declared in `initDefaultCommand` within the subsystem) is added to the scheduler.
