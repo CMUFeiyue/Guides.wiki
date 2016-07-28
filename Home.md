@@ -25,3 +25,4 @@ These are here to help you understand the existing code base, learn how contribu
 - If you ever encounter problems, take a look at the [Common Problems](https://github.com/CMUFeiyue/Guides/wiki/Common-Problems) guide.
 - APIs are incredibly helpful when you're using outside libraries. To find out more about the WPILib API and how to read it, take a look at [Reading an API](https://github.com/CMUFeiyue/Guides/wiki/Reading-an-API)
 - For more information about proper documenting and logging please see [Documenting Your Work](https://github.com/CMUFeiyue/Guides/wiki/Documenting-your-work)
+- Before running your code, you should verify that all the port numbers in your code match with the physical system. You can use [Determining Port Numbers](https://github.com/CMUFeiyue/Guides/wiki/Determining-Port-Numbers) as a reference for how to do that.
