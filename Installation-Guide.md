@@ -186,6 +186,7 @@ Un-check the box, then Click "Next"
 [[https://github.com/CMUFeiyue/Guides/blob/master/images/installation/driver05.png]]
 
 Enter full name and organization and the serial number from your kit of parts then click Next
+{delete this after Feiyue} Serial Number: M81X07988
 
 [[https://github.com/CMUFeiyue/Guides/blob/master/images/installation/driver06.png]]
 
