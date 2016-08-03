@@ -20,6 +20,7 @@ These are here to help you understand the existing code base, learn how contribu
 - [Using a Limit Switch](https://github.com/CMUFeiyue/Guides/wiki/Using-a-Limit-Switch) explains how to go about modifying subsystems and commands to react to a limit switch.
 - [The Camera Project](https://github.com/CMUFeiyue/Guides/wiki/The-Camera-Project) goes over the entire camera and computer vision project line by line. If you want to get into using computer vision to assist your robot, this is a good place to start.
 - The [ReferenceRobot](https://github.com/CMUFeiyue/Feiyue_2016/tree/master/ReferenceRobot) in the Feiyue_2016 github combines all the components in a project that drives a chassis with a joystick until a limit switch is pressed while running computer vision. You can reference this for information on how to grow your robot project.
+- The [PIDGearBox](https://github.com/CMUFeiyue/Feiyue_2016/tree/master/PIDGearBox) project in the Feiyue_2016 github contains some code to make adding tunable PID control easier. For some background information on what PID control is, take a look at the youtube videos [Controlling Self Driving Cars](https://www.youtube.com/watch?v=4Y7zG48uHRo) and [PID Control - A brief introduction](https://www.youtube.com/watch?v=UR0hOmjaHp0)
 
 ## Extras:
 - If you ever encounter problems, take a look at the [Common Problems](https://github.com/CMUFeiyue/Guides/wiki/Common-Problems) guide.
