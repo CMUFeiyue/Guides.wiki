@@ -1,4 +1,4 @@
-**[Understanding the Camera Project](The-Camera-Project)**
+**[The Camera Project](The-Camera-Project)**
 * **[Overview](The-Camera-Project#overview)**
   * **[Subsystems](The-Camera-Project#subsystems)**
   * **[Commands](The-Camera-Project#commands)**
@@ -323,10 +323,10 @@ targets.add(yellowCard);
 ###Vision Pipeline
 The example pipeline included in the code has several steps.
 
-1. [`resizeImage`](Understanding-the-Camera-Project#1-resizeimage): Scales the image down
-2. [`thresholdImage`](Understanding-the-Camera-Project#2-thresholdimage): Thresholds the image based on the attributes of a provided target
-3. [`identifyParticles`](Understanding-the-Camera-Project#3-identifyparticles): Finds all the relevant particles in the image
-4. [`drawParticleBox`](Understanding-the-Camera-Project#4-drawparticlebox): Draws a bounding box around the largest particle found
+1. [`resizeImage`](The-Camera-Project#1-resizeimage): Scales the image down
+2. [`thresholdImage`](The-Camera-Project#2-thresholdimage): Thresholds the image based on the attributes of a provided target
+3. [`identifyParticles`](The-Camera-Project#3-identifyparticles): Finds all the relevant particles in the image
+4. [`drawParticleBox`](The-Camera-Project#4-drawparticlebox): Draws a bounding box around the largest particle found
 
 The `findTarget` method runs this pipeline with a given image and target. The individual steps are explained below.
 ```java
