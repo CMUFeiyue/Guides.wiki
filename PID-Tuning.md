@@ -1,4 +1,7 @@
 ##Overview
+This guide walks through the use of PID tuning for beginners. It covers general concepts of PID control, as well how to write custom subsystems to allow for easy tuning. There are two projects outlined, both of which can be found in the [Feiyue_2016](https://github.com/CMUFeiyue/Feiyue_2016) repository. [PIDGearBox](https://github.com/CMUFeiyue/Feiyue_2016/tree/master/PIDGearBox) is an example subsystem integrating PID control, and [PIDTuner](https://github.com/CMUFeiyue/Feiyue_2016/tree/master/PIDTuner) allows for the graphing of responses.
 
 ##Dependencies
 Download [JFreeChart](http://www.jfree.org/jfreechart/download.html) and a jar of the [NetworkTables-desktop](http://first.wpi.edu/FRC/roborio/maven/release/edu/wpi/first/wpilib/networktables/java/NetworkTables/3.0.0-SNAPSHOT/NetworkTables-3.0.0-20160211.210246-4-desktop.jar). At the time of writing, the links were to the most recent versions of both libraries, however it may be necessary to explore the [full page of libraries] (http://first.wpi.edu/FRC/roborio/maven/release/edu/wpi/first/wpilib/networktables/java/NetworkTables/3.0.0-SNAPSHOT/) or the [Maven Artifacts screensteps article](https://wpilib.screenstepslive.com/s/4485/m/wpilib_source/l/480976-maven-artifacts) for more up-to-date resources. Any version of the NetworkTables-desktop jar should be sufficient.
+
+Make sure to update the build path of the PID Tuning project before continuing.
