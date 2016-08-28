@@ -1,0 +1,4 @@
+##Overview
+
+##Dependencies
+Download [JFreeChart](http://www.jfree.org/jfreechart/download.html) and a jar of the [NetworkTables-desktop](http://first.wpi.edu/FRC/roborio/maven/release/edu/wpi/first/wpilib/networktables/java/NetworkTables/3.0.0-SNAPSHOT/NetworkTables-3.0.0-20160211.210246-4-desktop.jar). At the time of writing, the links were to the most recent versions of both libraries, however it may be necessary to explore the [full page of libraries] (http://first.wpi.edu/FRC/roborio/maven/release/edu/wpi/first/wpilib/networktables/java/NetworkTables/3.0.0-SNAPSHOT/) or the [Maven Artifacts screensteps article](https://wpilib.screenstepslive.com/s/4485/m/wpilib_source/l/480976-maven-artifacts) for more up-to-date resources. Any version of the NetworkTables-desktop jar should be sufficient.
