@@ -159,15 +159,11 @@ try {
 	NIVision.IMAQdxGrab(streamID, frame, 1);
 	return frame;
 }
-catch(Exception e) {
-	log.warning(camName.toString() + " is not open");
-	return null;
-}
 ```
 
 Otherwise an error is logged and `NULL` is returned.
 ```java
-else {
+catch(Exception e) {
 	log.warning(camName.toString() + " is not open");
 	return null;
 }
