@@ -148,9 +148,20 @@ public Image getImage(RobotMap.Camera camName)
 If the `streamID` of the given camera is not `INVALID_CAM` (meaning the camera was successfully opened), a frame is grabbed from the camera and returned.
 ```java
 int streamID = camName.getStreamID();
-if (streamID != RobotMap.Camera.INVALID_CAM) {
+
+//If the camera does not have a valid stream ID, try again to open it
+if(streamID != RobotMap.Camera.INVALID_CAM) {
+	openCamera(camName);	
+}
+		
+//Make sure the robot does not crash if something goes wrong with acquiring image
+try {
 	NIVision.IMAQdxGrab(streamID, frame, 1);
 	return frame;
+}
+catch(Exception e) {
+	log.warning(camName.toString() + " is not open");
+	return null;
 }
 ```
 
